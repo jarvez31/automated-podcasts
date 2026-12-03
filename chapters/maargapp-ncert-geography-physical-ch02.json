@@ -1,0 +1,37 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "The Origin and Evolution of the Earth"
+  },
+  {
+   "startTime": 46.6,
+   "title": "Early Theories"
+  },
+  {
+   "startTime": 117.7,
+   "title": "Modern Theories"
+  },
+  {
+   "startTime": 286.5,
+   "title": "The Star Formation"
+  },
+  {
+   "startTime": 439.9,
+   "title": "Evolution of the Earth"
+  },
+  {
+   "startTime": 509.8,
+   "title": "Evolution of Lithosphere"
+  },
+  {
+   "startTime": 580.5,
+   "title": "Evolution of Atmosphere and Hydrosphere"
+  },
+  {
+   "startTime": 740.1,
+   "title": "Origin of Life"
+  }
+ ]
+}

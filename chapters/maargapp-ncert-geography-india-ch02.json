@@ -1,0 +1,61 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Structure and Physiography"
+  },
+  {
+   "startTime": 132.6,
+   "title": "The Peninsular Block"
+  },
+  {
+   "startTime": 266.0,
+   "title": "The Himalayas and Other Peninsular…"
+  },
+  {
+   "startTime": 306.2,
+   "title": "Indo-ganga-brahmaputra Plain"
+  },
+  {
+   "startTime": 374.2,
+   "title": "Physiography"
+  },
+  {
+   "startTime": 427.3,
+   "title": "The North and Northeastern Mountains"
+  },
+  {
+   "startTime": 521.4,
+   "title": "The Northern Plains"
+  },
+  {
+   "startTime": 690.8,
+   "title": "The Peninsular Plateau"
+  },
+  {
+   "startTime": 840.0,
+   "title": "The Deccan Plateau"
+  },
+  {
+   "startTime": 924.3,
+   "title": "The Central Highlands"
+  },
+  {
+   "startTime": 1016.9,
+   "title": "The Northeastern Plateau"
+  },
+  {
+   "startTime": 1092.7,
+   "title": "The Indian Desert"
+  },
+  {
+   "startTime": 1206.8,
+   "title": "The Coastal Plains"
+  },
+  {
+   "startTime": 1365.5,
+   "title": "The Islands"
+  }
+ ]
+}

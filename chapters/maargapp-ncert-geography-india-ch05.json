@@ -1,0 +1,61 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Natural Vegetation"
+  },
+  {
+   "startTime": 93.2,
+   "title": "Types of Forests"
+  },
+  {
+   "startTime": 218.0,
+   "title": "Tropical Deciduous Forests"
+  },
+  {
+   "startTime": 330.6,
+   "title": "Tropical Thorn Forests"
+  },
+  {
+   "startTime": 370.3,
+   "title": "Montane Forests"
+  },
+  {
+   "startTime": 549.1,
+   "title": "Littoral and Swamp Forests"
+  },
+  {
+   "startTime": 690.0,
+   "title": "Forest Conservation"
+  },
+  {
+   "startTime": 794.9,
+   "title": "Forests and Life"
+  },
+  {
+   "startTime": 857.7,
+   "title": "Social Forestry"
+  },
+  {
+   "startTime": 952.8,
+   "title": "Farm Forestry"
+  },
+  {
+   "startTime": 984.6,
+   "title": "Wildlife"
+  },
+  {
+   "startTime": 1090.5,
+   "title": "Wildlife Conservation in India"
+  },
+  {
+   "startTime": 1189.4,
+   "title": "Table 5.1 : List of Biosphere Reserves"
+  },
+  {
+   "startTime": 1461.2,
+   "title": "Biosphere Reserves"
+  }
+ ]
+}

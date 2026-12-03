@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Solar Radiation, Heat Balance and…"
+  },
+  {
+   "startTime": 74.7,
+   "title": "Solar Radiation"
+  },
+  {
+   "startTime": 255.7,
+   "title": "The Passage of Solar Radiation…"
+  },
+  {
+   "startTime": 338.4,
+   "title": "Heating and Cooling of Atmosphere"
+  },
+  {
+   "startTime": 486.3,
+   "title": "Heat Budget of the Planet Earth"
+  },
+  {
+   "startTime": 618.2,
+   "title": "Variation in the Net Heat Budget at…"
+  },
+  {
+   "startTime": 670.8,
+   "title": "Temperature"
+  },
+  {
+   "startTime": 818.9,
+   "title": "Distribution of Temperature"
+  },
+  {
+   "startTime": 1023.7,
+   "title": "Inversion of Temperature"
+  }
+ ]
+}

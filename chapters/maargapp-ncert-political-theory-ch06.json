@@ -1,0 +1,37 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Citizenship"
+  },
+  {
+   "startTime": 79.2,
+   "title": "6.1 Introduction"
+  },
+  {
+   "startTime": 293.3,
+   "title": "6.2 Full and Equal Membership"
+  },
+  {
+   "startTime": 430.7,
+   "title": "Martin Luther King"
+  },
+  {
+   "startTime": 733.6,
+   "title": "6.3 Equal Rights"
+  },
+  {
+   "startTime": 1132.3,
+   "title": "6.4 Citizen and Nation"
+  },
+  {
+   "startTime": 1548.6,
+   "title": "6.5 Universal Citizenship"
+  },
+  {
+   "startTime": 1782.2,
+   "title": "6.6 Global Citizenship"
+  }
+ ]
+}

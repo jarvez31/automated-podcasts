@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:psc="http://podlove.org/simple-chapters" version="2.0">
   <channel>
-    <title>UPSC NCERT Audiobooks — Maargapp</title>
+    <title>UPSC NCERT Polity Audiobooks | Maarg</title>
     <link>https://github.com/jarvez31/automated-podcasts</link>
-    <description>Complete chapter-by-chapter audiobooks of Class 6 to 12 NCERTs for UPSC Civil Services Examination (IAS / IPS / IFS) aspirants, produced by Maargapp. Season 1 covers Class 11 Political Science: Indian Constitution at Work. Broadcast-grade narration with warmth equalization and ACX loudness compliance for deep conceptual understanding and daily revision on the go.
+    <description>Polity NCERTs for UPSC Civil Services (IAS, IPS, IFS) aspirants, read word for word from the textbooks, one episode per chapter, with chapter markers for every section. Season 1: NCERT Class 11 Political Science: Indian Constitution at Work; Season 2: NCERT Class 11 Political Science: Political Theory.
 
-Educational Fair Use Notice: Produced under Section 52 of the Indian Copyright Act for educational study. Content sourced from NCERT curriculum. Maargapp is an independent educational brand.</description>
+Educational Fair Use Notice: Produced under Section 52 of the Indian Copyright Act for educational study. Content sourced from the NCERT curriculum. Maargapp is an independent educational brand.</description>
     <language>en</language>
     <itunes:author>Maargapp</itunes:author>
     <itunes:type>serial</itunes:type>
@@ -21,138 +21,1205 @@ Educational Fair Use Notice: Produced under Section 52 of the Indian Copyright A
     <itunes:image href="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/audiobooks_cover_v2.jpg" />
     <image>
       <url>https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/audiobooks_cover_v2.jpg</url>
-      <title>UPSC NCERT Audiobooks — Maargapp</title>
+      <title>UPSC NCERT Polity Audiobooks | Maarg</title>
       <link>https://github.com/jarvez31/automated-podcasts</link>
     </image>
     <item>
-      <title>Class 11 Polity • Ch 01: Constitution — Why and How?</title>
-      <description>Chapter 1 of NCERT Class 11 Political Science: Indian Constitution at Work. Complete audio narration of 'Constitution: Why and How?'. Explores why societies need constitutions, the making of the Indian Constitution, Constituent Assembly debates, and key institutional arrangements. Narrated for UPSC CSE (IAS/IPS/IFS) aspirants with ACX broadcast clarity.</description>
-      <itunes:summary>Chapter 1 of NCERT Class 11 Political Science: Indian Constitution at Work. Complete audio narration of 'Constitution: Why and How?'. Explores why societies need constitutions, the making of the Indian Constitution, Constituent Assembly debates, and key institutional arrangements. Narrated for UPSC CSE (IAS/IPS/IFS) aspirants with ACX broadcast clarity.</itunes:summary>
+      <title>Indian Constitution at Work • Ch 01: Constitution: Why and How?</title>
+      <description>Chapter 1 of NCERT Class 11 Political Science: Indian Constitution at Work: Constitution: Why and How?. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Constitution: Why and How?
+00:48 Why Do We Need a Constitution?
+03:47 Specification of decision making powers
+06:30 Limitations on the powers of government
+08:48 Aspirations and goals of a society
+11:09 Enabling provisions of the Constitution
+12:04 Fundamental identity of a people
+14:23 The Authority of a Constitution
+15:52 Mode of promulgation
+17:57 The substantive provisions of a…
+18:52 Debate over Constitution making in…
+21:15 Balanced institutional design
+24:30 How was the Indian Constitution made?
+27:36 Composition of the Constituent Assembly
+29:49 The Principle of Deliberation
+33:39 Procedures
+35:00 Inheritance of the nationalist movement
+36:59 Main points of the Objectives…
+38:24 Institutional arrangements
+40:39 Provisions adapted from constitutions…
+41:22 Conclusion
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 1 of NCERT Class 11 Political Science: Indian Constitution at Work: Constitution: Why and How?. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Constitution: Why and How?
+00:48 Why Do We Need a Constitution?
+03:47 Specification of decision making powers
+06:30 Limitations on the powers of government
+08:48 Aspirations and goals of a society
+11:09 Enabling provisions of the Constitution
+12:04 Fundamental identity of a people
+14:23 The Authority of a Constitution
+15:52 Mode of promulgation
+17:57 The substantive provisions of a…
+18:52 Debate over Constitution making in…
+21:15 Balanced institutional design
+24:30 How was the Indian Constitution made?
+27:36 Composition of the Constituent Assembly
+29:49 The Principle of Deliberation
+33:39 Procedures
+35:00 Inheritance of the nationalist movement
+36:59 Main points of the Objectives…
+38:24 Institutional arrangements
+40:39 Provisions adapted from constitutions…
+41:22 Conclusion
+
+Follow @maargapp on Instagram.</itunes:summary>
       <pubDate>Sat, 17 Oct 2026 08:00:00 +0530</pubDate>
       <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-polity-class11/ch01_constitution.mp3?v=68c039bb" length="51306235" type="audio/mpeg" />
       <guid isPermaLink="false">maargapp-ncert-polity-ch01</guid>
-      <itunes:duration>42:45</itunes:duration>
+      <itunes:duration>00:42:45</itunes:duration>
       <itunes:season>1</itunes:season>
       <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Constitution: Why and How?" />
+        <psc:chapter start="00:00:48.200" title="Why Do We Need a Constitution?" />
+        <psc:chapter start="00:03:47.200" title="Specification of decision making powers" />
+        <psc:chapter start="00:06:30.400" title="Limitations on the powers of government" />
+        <psc:chapter start="00:08:48.900" title="Aspirations and goals of a society" />
+        <psc:chapter start="00:11:09.800" title="Enabling provisions of the Constitution" />
+        <psc:chapter start="00:12:04.100" title="Fundamental identity of a people" />
+        <psc:chapter start="00:14:23.800" title="The Authority of a Constitution" />
+        <psc:chapter start="00:15:52.400" title="Mode of promulgation" />
+        <psc:chapter start="00:17:57.000" title="The substantive provisions of a…" />
+        <psc:chapter start="00:18:52.600" title="Debate over Constitution making in…" />
+        <psc:chapter start="00:21:15.100" title="Balanced institutional design" />
+        <psc:chapter start="00:24:30.600" title="How was the Indian Constitution made?" />
+        <psc:chapter start="00:27:36.300" title="Composition of the Constituent Assembly" />
+        <psc:chapter start="00:29:49.000" title="The Principle of Deliberation" />
+        <psc:chapter start="00:33:39.700" title="Procedures" />
+        <psc:chapter start="00:35:00.200" title="Inheritance of the nationalist movement" />
+        <psc:chapter start="00:36:59.300" title="Main points of the Objectives…" />
+        <psc:chapter start="00:38:24.900" title="Institutional arrangements" />
+        <psc:chapter start="00:40:39.500" title="Provisions adapted from constitutions…" />
+        <psc:chapter start="00:41:22.500" title="Conclusion" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-polity-ch01.json" type="application/json+chapters" />
     </item>
     <item>
-      <title>Class 11 Polity • Ch 02: Rights in the Indian Constitution</title>
-      <description>Chapter 2 of NCERT Class 11 Political Science: Indian Constitution at Work. Complete audio narration of 'Rights in the Indian Constitution'. In-depth analysis of Fundamental Rights (Articles 12 to 35), Directive Principles of State Policy (DPSP), Fundamental Duties, and National Human Rights Commission (NHRC). Mastered for UPSC CSE.</description>
-      <itunes:summary>Chapter 2 of NCERT Class 11 Political Science: Indian Constitution at Work. Complete audio narration of 'Rights in the Indian Constitution'. In-depth analysis of Fundamental Rights (Articles 12 to 35), Directive Principles of State Policy (DPSP), Fundamental Duties, and National Human Rights Commission (NHRC). Mastered for UPSC CSE.</itunes:summary>
+      <title>Indian Constitution at Work • Ch 02: Rights in the Indian Constitution</title>
+      <description>Chapter 2 of NCERT Class 11 Political Science: Indian Constitution at Work: Rights in the Indian Constitution. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Rights in the Indian Constitution
+00:49 The Importance of Rights
+03:30 Bill of Rights
+04:49 Fundamental Rights in the Indian…
+06:59 Bill of rights in the South African…
+08:20 Right to Equality
+09:18 Right to Equality
+10:11 Right against Exploitation
+10:42 Cultural and Educational Rights
+14:01 Right to Freedom
+14:42 Right to life and personal liberty
+16:01 Preventive detention
+17:24 Other freedoms
+19:08 Rights of accused
+19:55 Right against Exploitation
+21:02 Right to Freedom of Religion
+21:46 Freedom of faith and worship
+23:41 Equality of all religions
+24:37 Cultural and Educational Rights
+26:55 Right to Constitutional Remedies
+29:29 National Human Rights Commission (NHRC)
+31:26 Directive Principles of State Policy
+32:52 What do the Directive Principles…
+34:04 Fundamental Duties of citizens
+34:52 Relationship between Fundamental…
+37:11 Right to Property
+39:07 Conclusion
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 2 of NCERT Class 11 Political Science: Indian Constitution at Work: Rights in the Indian Constitution. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Rights in the Indian Constitution
+00:49 The Importance of Rights
+03:30 Bill of Rights
+04:49 Fundamental Rights in the Indian…
+06:59 Bill of rights in the South African…
+08:20 Right to Equality
+09:18 Right to Equality
+10:11 Right against Exploitation
+10:42 Cultural and Educational Rights
+14:01 Right to Freedom
+14:42 Right to life and personal liberty
+16:01 Preventive detention
+17:24 Other freedoms
+19:08 Rights of accused
+19:55 Right against Exploitation
+21:02 Right to Freedom of Religion
+21:46 Freedom of faith and worship
+23:41 Equality of all religions
+24:37 Cultural and Educational Rights
+26:55 Right to Constitutional Remedies
+29:29 National Human Rights Commission (NHRC)
+31:26 Directive Principles of State Policy
+32:52 What do the Directive Principles…
+34:04 Fundamental Duties of citizens
+34:52 Relationship between Fundamental…
+37:11 Right to Property
+39:07 Conclusion
+
+Follow @maargapp on Instagram.</itunes:summary>
       <pubDate>Sat, 17 Oct 2026 08:10:00 +0530</pubDate>
       <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-polity-class11/ch02_constitution.mp3?v=2caa4126" length="48367202" type="audio/mpeg" />
       <guid isPermaLink="false">maargapp-ncert-polity-ch02</guid>
-      <itunes:duration>40:18</itunes:duration>
+      <itunes:duration>00:40:18</itunes:duration>
       <itunes:season>1</itunes:season>
       <itunes:episode>2</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Rights in the Indian Constitution" />
+        <psc:chapter start="00:00:49.500" title="The Importance of Rights" />
+        <psc:chapter start="00:03:30.300" title="Bill of Rights" />
+        <psc:chapter start="00:04:49.200" title="Fundamental Rights in the Indian…" />
+        <psc:chapter start="00:06:59.400" title="Bill of rights in the South African…" />
+        <psc:chapter start="00:08:20.100" title="Right to Equality" />
+        <psc:chapter start="00:09:18.300" title="Right to Equality" />
+        <psc:chapter start="00:10:11.900" title="Right against Exploitation" />
+        <psc:chapter start="00:10:42.400" title="Cultural and Educational Rights" />
+        <psc:chapter start="00:14:01.700" title="Right to Freedom" />
+        <psc:chapter start="00:14:42.700" title="Right to life and personal liberty" />
+        <psc:chapter start="00:16:01.100" title="Preventive detention" />
+        <psc:chapter start="00:17:24.600" title="Other freedoms" />
+        <psc:chapter start="00:19:08.800" title="Rights of accused" />
+        <psc:chapter start="00:19:55.800" title="Right against Exploitation" />
+        <psc:chapter start="00:21:02.200" title="Right to Freedom of Religion" />
+        <psc:chapter start="00:21:46.000" title="Freedom of faith and worship" />
+        <psc:chapter start="00:23:41.900" title="Equality of all religions" />
+        <psc:chapter start="00:24:37.700" title="Cultural and Educational Rights" />
+        <psc:chapter start="00:26:55.400" title="Right to Constitutional Remedies" />
+        <psc:chapter start="00:29:29.400" title="National Human Rights Commission (NHRC)" />
+        <psc:chapter start="00:31:26.400" title="Directive Principles of State Policy" />
+        <psc:chapter start="00:32:52.700" title="What do the Directive Principles…" />
+        <psc:chapter start="00:34:04.900" title="Fundamental Duties of citizens" />
+        <psc:chapter start="00:34:52.000" title="Relationship between Fundamental…" />
+        <psc:chapter start="00:37:11.200" title="Right to Property" />
+        <psc:chapter start="00:39:07.800" title="Conclusion" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-polity-ch02.json" type="application/json+chapters" />
     </item>
     <item>
-      <title>Class 11 Polity • Ch 03: Election and Representation</title>
-      <description>Chapter 3 of NCERT Class 11 Political Science: Indian Constitution at Work. Complete audio narration of 'Election and Representation'. Contrasts First Past the Post (FPTP) with Proportional Representation (PR), powers of the Election Commission of India (ECI), electoral reforms, and reserved constituencies. Mastered for UPSC CSE.</description>
-      <itunes:summary>Chapter 3 of NCERT Class 11 Political Science: Indian Constitution at Work. Complete audio narration of 'Election and Representation'. Contrasts First Past the Post (FPTP) with Proportional Representation (PR), powers of the Election Commission of India (ECI), electoral reforms, and reserved constituencies. Mastered for UPSC CSE.</itunes:summary>
+      <title>Indian Constitution at Work • Ch 03: Election and Representation</title>
+      <description>Chapter 3 of NCERT Class 11 Political Science: Indian Constitution at Work: Election and Representation. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Election and Representation
+01:43 Elections and Democracy
+05:34 Election System in India
+07:16 First Past the Post System
+08:27 Votes and seats won by some major…
+10:59 Proportional Representation
+12:51 Proportional Representation in Israel
+15:06 Comparison of FPTP and PR system of…
+16:01 How does PR work in Rajya Sabha…
+17:35 Why did India adopt the FPTP system?
+21:51 Reservation of Constituencies
+28:06 Free and Fair Elections
+31:12 Independent Election Commission
+35:36 Special majority
+40:43 Electoral Reforms
+43:38 Conclusion
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 3 of NCERT Class 11 Political Science: Indian Constitution at Work: Election and Representation. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Election and Representation
+01:43 Elections and Democracy
+05:34 Election System in India
+07:16 First Past the Post System
+08:27 Votes and seats won by some major…
+10:59 Proportional Representation
+12:51 Proportional Representation in Israel
+15:06 Comparison of FPTP and PR system of…
+16:01 How does PR work in Rajya Sabha…
+17:35 Why did India adopt the FPTP system?
+21:51 Reservation of Constituencies
+28:06 Free and Fair Elections
+31:12 Independent Election Commission
+35:36 Special majority
+40:43 Electoral Reforms
+43:38 Conclusion
+
+Follow @maargapp on Instagram.</itunes:summary>
       <pubDate>Sat, 17 Oct 2026 08:20:00 +0530</pubDate>
       <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-polity-class11/ch03_constitution.mp3?v=26c0cb3c" length="55663676" type="audio/mpeg" />
       <guid isPermaLink="false">maargapp-ncert-polity-ch03</guid>
-      <itunes:duration>46:23</itunes:duration>
+      <itunes:duration>00:46:23</itunes:duration>
       <itunes:season>1</itunes:season>
       <itunes:episode>3</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Election and Representation" />
+        <psc:chapter start="00:01:43.100" title="Elections and Democracy" />
+        <psc:chapter start="00:05:34.200" title="Election System in India" />
+        <psc:chapter start="00:07:16.700" title="First Past the Post System" />
+        <psc:chapter start="00:08:27.100" title="Votes and seats won by some major…" />
+        <psc:chapter start="00:10:59.900" title="Proportional Representation" />
+        <psc:chapter start="00:12:51.500" title="Proportional Representation in Israel" />
+        <psc:chapter start="00:15:06.200" title="Comparison of FPTP and PR system of…" />
+        <psc:chapter start="00:16:01.500" title="How does PR work in Rajya Sabha…" />
+        <psc:chapter start="00:17:35.900" title="Why did India adopt the FPTP system?" />
+        <psc:chapter start="00:21:51.300" title="Reservation of Constituencies" />
+        <psc:chapter start="00:28:06.100" title="Free and Fair Elections" />
+        <psc:chapter start="00:31:12.500" title="Independent Election Commission" />
+        <psc:chapter start="00:35:36.900" title="Special majority" />
+        <psc:chapter start="00:40:43.400" title="Electoral Reforms" />
+        <psc:chapter start="00:43:38.500" title="Conclusion" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-polity-ch03.json" type="application/json+chapters" />
     </item>
     <item>
-      <title>Class 11 Polity • Ch 04: Executive</title>
-      <description>Chapter 4 of NCERT Class 11 Political Science: Indian Constitution at Work. Complete audio narration of 'Executive'. Covers the Parliamentary Executive in India, powers and constitutional role of the President, Prime Minister, Council of Ministers, and the Permanent Civil Services. Mastered for UPSC CSE.</description>
-      <itunes:summary>Chapter 4 of NCERT Class 11 Political Science: Indian Constitution at Work. Complete audio narration of 'Executive'. Covers the Parliamentary Executive in India, powers and constitutional role of the President, Prime Minister, Council of Ministers, and the Permanent Civil Services. Mastered for UPSC CSE.</itunes:summary>
+      <title>Indian Constitution at Work • Ch 04: Executive</title>
+      <description>Chapter 4 of NCERT Class 11 Political Science: Indian Constitution at Work: Executive. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Executive
+00:54 What Is an Executive?
+03:14 What Are the Different Types of…
+05:27 Semi-presidential Executive in Sri…
+08:01 Parliamentary Executive in India
+10:50 Power and position of President
+12:49 Discretionary Powers of the President
+18:12 President's role in choosing the…
+20:02 The Vice President of India
+20:55 Prime Minister and Council of Ministers
+24:03 Size of the Council of Ministers
+30:09 Permanent Executive: Bureaucracy
+36:24 Conclusion
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 4 of NCERT Class 11 Political Science: Indian Constitution at Work: Executive. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Executive
+00:54 What Is an Executive?
+03:14 What Are the Different Types of…
+05:27 Semi-presidential Executive in Sri…
+08:01 Parliamentary Executive in India
+10:50 Power and position of President
+12:49 Discretionary Powers of the President
+18:12 President's role in choosing the…
+20:02 The Vice President of India
+20:55 Prime Minister and Council of Ministers
+24:03 Size of the Council of Ministers
+30:09 Permanent Executive: Bureaucracy
+36:24 Conclusion
+
+Follow @maargapp on Instagram.</itunes:summary>
       <pubDate>Sat, 17 Oct 2026 08:30:00 +0530</pubDate>
       <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-polity-class11/ch04_constitution.mp3?v=5eb42871" length="44780618" type="audio/mpeg" />
       <guid isPermaLink="false">maargapp-ncert-polity-ch04</guid>
-      <itunes:duration>37:19</itunes:duration>
+      <itunes:duration>00:37:18</itunes:duration>
       <itunes:season>1</itunes:season>
       <itunes:episode>4</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Executive" />
+        <psc:chapter start="00:00:54.600" title="What Is an Executive?" />
+        <psc:chapter start="00:03:14.500" title="What Are the Different Types of…" />
+        <psc:chapter start="00:05:27.800" title="Semi-presidential Executive in Sri…" />
+        <psc:chapter start="00:08:01.100" title="Parliamentary Executive in India" />
+        <psc:chapter start="00:10:50.100" title="Power and position of President" />
+        <psc:chapter start="00:12:49.800" title="Discretionary Powers of the President" />
+        <psc:chapter start="00:18:12.600" title="President's role in choosing the…" />
+        <psc:chapter start="00:20:02.700" title="The Vice President of India" />
+        <psc:chapter start="00:20:55.800" title="Prime Minister and Council of Ministers" />
+        <psc:chapter start="00:24:03.200" title="Size of the Council of Ministers" />
+        <psc:chapter start="00:30:09.200" title="Permanent Executive: Bureaucracy" />
+        <psc:chapter start="00:36:24.000" title="Conclusion" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-polity-ch04.json" type="application/json+chapters" />
     </item>
     <item>
-      <title>Class 11 Polity • Ch 05: Legislature</title>
-      <description>Chapter 5 of NCERT Class 11 Political Science: Indian Constitution at Work. Complete audio narration of 'Legislature'. Examines bicameralism, Lok Sabha vs Rajya Sabha, legislative procedure (how bills become laws), parliamentary oversight mechanisms, and standing committees. Mastered for UPSC CSE.</description>
-      <itunes:summary>Chapter 5 of NCERT Class 11 Political Science: Indian Constitution at Work. Complete audio narration of 'Legislature'. Examines bicameralism, Lok Sabha vs Rajya Sabha, legislative procedure (how bills become laws), parliamentary oversight mechanisms, and standing committees. Mastered for UPSC CSE.</itunes:summary>
+      <title>Indian Constitution at Work • Ch 05: Legislature</title>
+      <description>Chapter 5 of NCERT Class 11 Political Science: Indian Constitution at Work: Legislature. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Legislature
+00:36 Why Do We Need a Parliament?
+02:05 Why Do We Need Two Houses of…
+04:07 Rajya Sabha
+07:00 Bicameralism in Germany
+08:33 Lok Sabha
+09:35 What Does the Parliament Do?
+13:04 Powers of Rajya Sabha
+14:01 Powers of Rajya Sabha
+14:36 Special Powers of Rajya Sabha
+16:32 How Does the Parliament Make Laws?
+20:49 How Does the Parliament Control the…
+22:20 Instruments of Parliamentary Control
+28:36 What Do the Committees of Parliament…
+31:09 How Does the Parliament Regulate…
+33:29 Conclusion
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 5 of NCERT Class 11 Political Science: Indian Constitution at Work: Legislature. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Legislature
+00:36 Why Do We Need a Parliament?
+02:05 Why Do We Need Two Houses of…
+04:07 Rajya Sabha
+07:00 Bicameralism in Germany
+08:33 Lok Sabha
+09:35 What Does the Parliament Do?
+13:04 Powers of Rajya Sabha
+14:01 Powers of Rajya Sabha
+14:36 Special Powers of Rajya Sabha
+16:32 How Does the Parliament Make Laws?
+20:49 How Does the Parliament Control the…
+22:20 Instruments of Parliamentary Control
+28:36 What Do the Committees of Parliament…
+31:09 How Does the Parliament Regulate…
+33:29 Conclusion
+
+Follow @maargapp on Instagram.</itunes:summary>
       <pubDate>Sat, 17 Oct 2026 08:40:00 +0530</pubDate>
       <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-polity-class11/ch05_constitution.mp3?v=34324a36" length="42000460" type="audio/mpeg" />
       <guid isPermaLink="false">maargapp-ncert-polity-ch05</guid>
-      <itunes:duration>35:00</itunes:duration>
+      <itunes:duration>00:34:59</itunes:duration>
       <itunes:season>1</itunes:season>
       <itunes:episode>5</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Legislature" />
+        <psc:chapter start="00:00:36.800" title="Why Do We Need a Parliament?" />
+        <psc:chapter start="00:02:05.900" title="Why Do We Need Two Houses of…" />
+        <psc:chapter start="00:04:07.600" title="Rajya Sabha" />
+        <psc:chapter start="00:07:00.800" title="Bicameralism in Germany" />
+        <psc:chapter start="00:08:33.000" title="Lok Sabha" />
+        <psc:chapter start="00:09:35.700" title="What Does the Parliament Do?" />
+        <psc:chapter start="00:13:04.500" title="Powers of Rajya Sabha" />
+        <psc:chapter start="00:14:01.700" title="Powers of Rajya Sabha" />
+        <psc:chapter start="00:14:36.600" title="Special Powers of Rajya Sabha" />
+        <psc:chapter start="00:16:32.300" title="How Does the Parliament Make Laws?" />
+        <psc:chapter start="00:20:49.700" title="How Does the Parliament Control the…" />
+        <psc:chapter start="00:22:20.700" title="Instruments of Parliamentary Control" />
+        <psc:chapter start="00:28:36.900" title="What Do the Committees of Parliament…" />
+        <psc:chapter start="00:31:09.200" title="How Does the Parliament Regulate…" />
+        <psc:chapter start="00:33:29.800" title="Conclusion" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-polity-ch05.json" type="application/json+chapters" />
     </item>
     <item>
-      <title>Class 11 Polity • Ch 06: Judiciary</title>
-      <description>Chapter 6 of NCERT Class 11 Political Science: Indian Constitution at Work. Complete audio narration of 'Judiciary'. Details judicial independence, appointment procedures (Collegium system), Supreme Court jurisdictions (Original, Appellate, Advisory, Writs), Judicial Activism, and Public Interest Litigation (PIL). Mastered for UPSC CSE.</description>
-      <itunes:summary>Chapter 6 of NCERT Class 11 Political Science: Indian Constitution at Work. Complete audio narration of 'Judiciary'. Details judicial independence, appointment procedures (Collegium system), Supreme Court jurisdictions (Original, Appellate, Advisory, Writs), Judicial Activism, and Public Interest Litigation (PIL). Mastered for UPSC CSE.</itunes:summary>
+      <title>Indian Constitution at Work • Ch 06: Judiciary</title>
+      <description>Chapter 6 of NCERT Class 11 Political Science: Indian Constitution at Work: Judiciary. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Judiciary
+00:48 Why Do We Need an Independent…
+01:48 Independence of Judiciary
+04:35 Appointment of Judges
+07:06 Removal of Judges
+08:24 Unsuccessful Attempt to Remove a Judge
+09:40 Structure of the Judiciary
+10:14 Jurisdiction of Supreme Court
+11:41 Writ Jurisdiction
+12:19 Appellate Jurisdiction
+13:31 Advisory Jurisdiction
+14:28 Article 137
+15:24 Judicial Activism
+17:34 Some Early PILs
+21:38 Judiciary and Rights
+26:08 Judiciary and Parliament
+33:06 Conclusion
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 6 of NCERT Class 11 Political Science: Indian Constitution at Work: Judiciary. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Judiciary
+00:48 Why Do We Need an Independent…
+01:48 Independence of Judiciary
+04:35 Appointment of Judges
+07:06 Removal of Judges
+08:24 Unsuccessful Attempt to Remove a Judge
+09:40 Structure of the Judiciary
+10:14 Jurisdiction of Supreme Court
+11:41 Writ Jurisdiction
+12:19 Appellate Jurisdiction
+13:31 Advisory Jurisdiction
+14:28 Article 137
+15:24 Judicial Activism
+17:34 Some Early PILs
+21:38 Judiciary and Rights
+26:08 Judiciary and Parliament
+33:06 Conclusion
+
+Follow @maargapp on Instagram.</itunes:summary>
       <pubDate>Sat, 17 Oct 2026 08:50:00 +0530</pubDate>
       <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-polity-class11/ch06_constitution.mp3?v=0acb306b" length="41585258" type="audio/mpeg" />
       <guid isPermaLink="false">maargapp-ncert-polity-ch06</guid>
-      <itunes:duration>34:39</itunes:duration>
+      <itunes:duration>00:34:39</itunes:duration>
       <itunes:season>1</itunes:season>
       <itunes:episode>6</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Judiciary" />
+        <psc:chapter start="00:00:48.200" title="Why Do We Need an Independent…" />
+        <psc:chapter start="00:01:48.800" title="Independence of Judiciary" />
+        <psc:chapter start="00:04:35.100" title="Appointment of Judges" />
+        <psc:chapter start="00:07:06.300" title="Removal of Judges" />
+        <psc:chapter start="00:08:24.400" title="Unsuccessful Attempt to Remove a Judge" />
+        <psc:chapter start="00:09:40.900" title="Structure of the Judiciary" />
+        <psc:chapter start="00:10:14.200" title="Jurisdiction of Supreme Court" />
+        <psc:chapter start="00:11:41.800" title="Writ Jurisdiction" />
+        <psc:chapter start="00:12:19.300" title="Appellate Jurisdiction" />
+        <psc:chapter start="00:13:31.700" title="Advisory Jurisdiction" />
+        <psc:chapter start="00:14:28.600" title="Article 137" />
+        <psc:chapter start="00:15:24.000" title="Judicial Activism" />
+        <psc:chapter start="00:17:34.600" title="Some Early PILs" />
+        <psc:chapter start="00:21:38.300" title="Judiciary and Rights" />
+        <psc:chapter start="00:26:08.700" title="Judiciary and Parliament" />
+        <psc:chapter start="00:33:06.300" title="Conclusion" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-polity-ch06.json" type="application/json+chapters" />
     </item>
     <item>
-      <title>Class 11 Polity • Ch 07: Federalism</title>
-      <description>Chapter 7 of NCERT Class 11 Political Science: Indian Constitution at Work. Complete audio narration of 'Federalism'. Explores Indian federal principles, division of powers (Union, State, Concurrent lists), Centre-State dynamics, role of Governors, President's Rule (Article 356), and interstate coordination. Mastered for UPSC CSE.</description>
-      <itunes:summary>Chapter 7 of NCERT Class 11 Political Science: Indian Constitution at Work. Complete audio narration of 'Federalism'. Explores Indian federal principles, division of powers (Union, State, Concurrent lists), Centre-State dynamics, role of Governors, President's Rule (Article 356), and interstate coordination. Mastered for UPSC CSE.</itunes:summary>
+      <title>Indian Constitution at Work • Ch 07: Federalism</title>
+      <description>Chapter 7 of NCERT Class 11 Political Science: Indian Constitution at Work: Federalism. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Federalism
+01:18 What Is Federalism?
+02:40 Federalism in West Indies
+07:08 Federalism in Nigeria
+08:37 Federalism in the Indian Constitution
+10:32 Division of Powers
+11:40 Constitution of India
+12:44 Federalism with a Strong Central…
+19:18 Conflicts in India's Federal System
+20:19 Centre-state Relations
+22:37 Demands for Autonomy
+24:28 Role of Governors and President's Rule
+27:26 Demands for New States
+29:26 Interstate Conflicts
+32:01 Special Provisions
+33:24 Jammu and Kashmir
+36:25 Conclusion
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 7 of NCERT Class 11 Political Science: Indian Constitution at Work: Federalism. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Federalism
+01:18 What Is Federalism?
+02:40 Federalism in West Indies
+07:08 Federalism in Nigeria
+08:37 Federalism in the Indian Constitution
+10:32 Division of Powers
+11:40 Constitution of India
+12:44 Federalism with a Strong Central…
+19:18 Conflicts in India's Federal System
+20:19 Centre-state Relations
+22:37 Demands for Autonomy
+24:28 Role of Governors and President's Rule
+27:26 Demands for New States
+29:26 Interstate Conflicts
+32:01 Special Provisions
+33:24 Jammu and Kashmir
+36:25 Conclusion
+
+Follow @maargapp on Instagram.</itunes:summary>
       <pubDate>Sat, 17 Oct 2026 09:00:00 +0530</pubDate>
       <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-polity-class11/ch07_constitution.mp3?v=08291258" length="45144459" type="audio/mpeg" />
       <guid isPermaLink="false">maargapp-ncert-polity-ch07</guid>
-      <itunes:duration>37:37</itunes:duration>
+      <itunes:duration>00:37:37</itunes:duration>
       <itunes:season>1</itunes:season>
       <itunes:episode>7</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Federalism" />
+        <psc:chapter start="00:01:18.200" title="What Is Federalism?" />
+        <psc:chapter start="00:02:40.200" title="Federalism in West Indies" />
+        <psc:chapter start="00:07:08.400" title="Federalism in Nigeria" />
+        <psc:chapter start="00:08:37.200" title="Federalism in the Indian Constitution" />
+        <psc:chapter start="00:10:32.800" title="Division of Powers" />
+        <psc:chapter start="00:11:40.900" title="Constitution of India" />
+        <psc:chapter start="00:12:44.100" title="Federalism with a Strong Central…" />
+        <psc:chapter start="00:19:18.200" title="Conflicts in India's Federal System" />
+        <psc:chapter start="00:20:19.700" title="Centre-state Relations" />
+        <psc:chapter start="00:22:37.400" title="Demands for Autonomy" />
+        <psc:chapter start="00:24:28.300" title="Role of Governors and President's Rule" />
+        <psc:chapter start="00:27:26.100" title="Demands for New States" />
+        <psc:chapter start="00:29:26.100" title="Interstate Conflicts" />
+        <psc:chapter start="00:32:01.400" title="Special Provisions" />
+        <psc:chapter start="00:33:24.900" title="Jammu and Kashmir" />
+        <psc:chapter start="00:36:25.000" title="Conclusion" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-polity-ch07.json" type="application/json+chapters" />
     </item>
     <item>
-      <title>Class 11 Polity • Ch 08: Local Governments</title>
-      <description>Chapter 8 of NCERT Class 11 Political Science: Indian Constitution at Work. Complete audio narration of 'Local Governments'. Detailed breakdown of democratic decentralisation, the 73rd and 74th Constitutional Amendment Acts, Panchayati Raj institutions, and urban local bodies. Mastered for UPSC CSE.</description>
-      <itunes:summary>Chapter 8 of NCERT Class 11 Political Science: Indian Constitution at Work. Complete audio narration of 'Local Governments'. Detailed breakdown of democratic decentralisation, the 73rd and 74th Constitutional Amendment Acts, Panchayati Raj institutions, and urban local bodies. Mastered for UPSC CSE.</itunes:summary>
+      <title>Indian Constitution at Work • Ch 08: Local Governments</title>
+      <description>Chapter 8 of NCERT Class 11 Political Science: Indian Constitution at Work: Local Governments. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Local Governments
+00:34 Why Local Governments?
+05:42 Growth of Local Government in India
+10:10 Local Governments in Independent India
+12:01 73rd and 74th Amendments
+13:48 73rd Amendment
+16:29 Transfer of Subjects
+17:23 Some subjects listed in the eleventh…
+19:31 State Election Commissioners
+20:44 74th Amendment
+22:15 Implementation of 73rd and 74th…
+29:12 Conclusion
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 8 of NCERT Class 11 Political Science: Indian Constitution at Work: Local Governments. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Local Governments
+00:34 Why Local Governments?
+05:42 Growth of Local Government in India
+10:10 Local Governments in Independent India
+12:01 73rd and 74th Amendments
+13:48 73rd Amendment
+16:29 Transfer of Subjects
+17:23 Some subjects listed in the eleventh…
+19:31 State Election Commissioners
+20:44 74th Amendment
+22:15 Implementation of 73rd and 74th…
+29:12 Conclusion
+
+Follow @maargapp on Instagram.</itunes:summary>
       <pubDate>Sat, 17 Oct 2026 09:10:00 +0530</pubDate>
       <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-polity-class11/ch08_constitution.mp3?v=7749295e" length="36462706" type="audio/mpeg" />
       <guid isPermaLink="false">maargapp-ncert-polity-ch08</guid>
-      <itunes:duration>30:23</itunes:duration>
+      <itunes:duration>00:30:23</itunes:duration>
       <itunes:season>1</itunes:season>
       <itunes:episode>8</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Local Governments" />
+        <psc:chapter start="00:00:34.600" title="Why Local Governments?" />
+        <psc:chapter start="00:05:42.600" title="Growth of Local Government in India" />
+        <psc:chapter start="00:10:10.600" title="Local Governments in Independent India" />
+        <psc:chapter start="00:12:01.200" title="73rd and 74th Amendments" />
+        <psc:chapter start="00:13:48.400" title="73rd Amendment" />
+        <psc:chapter start="00:16:29.500" title="Transfer of Subjects" />
+        <psc:chapter start="00:17:23.000" title="Some subjects listed in the eleventh…" />
+        <psc:chapter start="00:19:31.100" title="State Election Commissioners" />
+        <psc:chapter start="00:20:44.800" title="74th Amendment" />
+        <psc:chapter start="00:22:15.400" title="Implementation of 73rd and 74th…" />
+        <psc:chapter start="00:29:12.500" title="Conclusion" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-polity-ch08.json" type="application/json+chapters" />
     </item>
     <item>
-      <title>Class 11 Polity • Ch 09: Constitution as a Living Document</title>
-      <description>Chapter 9 of NCERT Class 11 Political Science: Indian Constitution at Work. Complete audio narration of 'Constitution as a Living Document'. Analyzes the amendment procedure under Article 368, judicial interpretations, the Basic Structure doctrine, and the landmark Kesavananda Bharati ruling. Mastered for UPSC CSE.</description>
-      <itunes:summary>Chapter 9 of NCERT Class 11 Political Science: Indian Constitution at Work. Complete audio narration of 'Constitution as a Living Document'. Analyzes the amendment procedure under Article 368, judicial interpretations, the Basic Structure doctrine, and the landmark Kesavananda Bharati ruling. Mastered for UPSC CSE.</itunes:summary>
+      <title>Indian Constitution at Work • Ch 09: Constitution as a Living Document</title>
+      <description>Chapter 9 of NCERT Class 11 Political Science: Indian Constitution at Work: Constitution as a Living Document. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Constitution as a Living Document
+06:01 How to Amend the Constitution?
+10:50 Special Majority
+15:05 Ratification by States
+16:50 Why Have There Been So Many Amendments?
+19:58 Contents of Amendments made so far
+22:10 Differing Interpretations
+25:43 Controversial Amendments
+28:09 Basic Structure and Evolution of the…
+30:23 Review of the Constitution
+32:11 Constitution as a Living Document
+34:33 Contribution of the Judiciary
+36:40 Maturity of the Political Leadership
+39:14 Conclusion
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 9 of NCERT Class 11 Political Science: Indian Constitution at Work: Constitution as a Living Document. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Constitution as a Living Document
+06:01 How to Amend the Constitution?
+10:50 Special Majority
+15:05 Ratification by States
+16:50 Why Have There Been So Many Amendments?
+19:58 Contents of Amendments made so far
+22:10 Differing Interpretations
+25:43 Controversial Amendments
+28:09 Basic Structure and Evolution of the…
+30:23 Review of the Constitution
+32:11 Constitution as a Living Document
+34:33 Contribution of the Judiciary
+36:40 Maturity of the Political Leadership
+39:14 Conclusion
+
+Follow @maargapp on Instagram.</itunes:summary>
       <pubDate>Sat, 17 Oct 2026 09:20:00 +0530</pubDate>
       <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-polity-class11/ch09_constitution.mp3?v=b894fa30" length="49201922" type="audio/mpeg" />
       <guid isPermaLink="false">maargapp-ncert-polity-ch09</guid>
-      <itunes:duration>41:00</itunes:duration>
+      <itunes:duration>00:41:00</itunes:duration>
       <itunes:season>1</itunes:season>
       <itunes:episode>9</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Constitution as a Living Document" />
+        <psc:chapter start="00:06:01.300" title="How to Amend the Constitution?" />
+        <psc:chapter start="00:10:50.700" title="Special Majority" />
+        <psc:chapter start="00:15:05.000" title="Ratification by States" />
+        <psc:chapter start="00:16:50.100" title="Why Have There Been So Many Amendments?" />
+        <psc:chapter start="00:19:58.000" title="Contents of Amendments made so far" />
+        <psc:chapter start="00:22:10.700" title="Differing Interpretations" />
+        <psc:chapter start="00:25:43.400" title="Controversial Amendments" />
+        <psc:chapter start="00:28:09.200" title="Basic Structure and Evolution of the…" />
+        <psc:chapter start="00:30:23.100" title="Review of the Constitution" />
+        <psc:chapter start="00:32:11.300" title="Constitution as a Living Document" />
+        <psc:chapter start="00:34:33.800" title="Contribution of the Judiciary" />
+        <psc:chapter start="00:36:40.400" title="Maturity of the Political Leadership" />
+        <psc:chapter start="00:39:14.100" title="Conclusion" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-polity-ch09.json" type="application/json+chapters" />
     </item>
     <item>
-      <title>Class 11 Polity • Ch 10: The Philosophy of the Constitution</title>
-      <description>Chapter 10 of NCERT Class 11 Political Science: Indian Constitution at Work. Complete audio narration of 'The Philosophy of the Constitution'. Explores political morality, individual freedom, social justice, Indian secularism, universal adult franchise, national identity, and procedural achievements. Mastered for UPSC CSE.</description>
-      <itunes:summary>Chapter 10 of NCERT Class 11 Political Science: Indian Constitution at Work. Complete audio narration of 'The Philosophy of the Constitution'. Explores political morality, individual freedom, social justice, Indian secularism, universal adult franchise, national identity, and procedural achievements. Mastered for UPSC CSE.</itunes:summary>
+      <title>Indian Constitution at Work • Ch 10: The Philosophy of the Constitution</title>
+      <description>Chapter 10 of NCERT Class 11 Political Science: Indian Constitution at Work: The Philosophy of the Constitution. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 The Philosophy of the Constitution
+01:27 What Is Meant by Philosophy of the…
+05:55 Constitution as Means of Democratic…
+08:29 Why do we need to go back to the…
+10:35 What Is the Political Philosophy of…
+11:17 Individual freedom
+13:05 Social Justice
+15:01 Respect for diversity and minority…
+17:12 Secularism
+19:48 Rights of Religious Groups
+23:14 Universal franchise
+25:21 Federalism
+27:17 National identity
+28:49 Procedural Achievements
+30:36 Criticisms
+36:38 Limitations
+38:01 Conclusion
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 10 of NCERT Class 11 Political Science: Indian Constitution at Work: The Philosophy of the Constitution. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 The Philosophy of the Constitution
+01:27 What Is Meant by Philosophy of the…
+05:55 Constitution as Means of Democratic…
+08:29 Why do we need to go back to the…
+10:35 What Is the Political Philosophy of…
+11:17 Individual freedom
+13:05 Social Justice
+15:01 Respect for diversity and minority…
+17:12 Secularism
+19:48 Rights of Religious Groups
+23:14 Universal franchise
+25:21 Federalism
+27:17 National identity
+28:49 Procedural Achievements
+30:36 Criticisms
+36:38 Limitations
+38:01 Conclusion
+
+Follow @maargapp on Instagram.</itunes:summary>
       <pubDate>Sat, 17 Oct 2026 09:30:00 +0530</pubDate>
       <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-polity-class11/ch10_constitution.mp3?v=d3eeb7ea" length="49061285" type="audio/mpeg" />
       <guid isPermaLink="false">maargapp-ncert-polity-ch10</guid>
-      <itunes:duration>40:53</itunes:duration>
+      <itunes:duration>00:40:53</itunes:duration>
       <itunes:season>1</itunes:season>
       <itunes:episode>10</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="The Philosophy of the Constitution" />
+        <psc:chapter start="00:01:27.900" title="What Is Meant by Philosophy of the…" />
+        <psc:chapter start="00:05:55.400" title="Constitution as Means of Democratic…" />
+        <psc:chapter start="00:08:29.500" title="Why do we need to go back to the…" />
+        <psc:chapter start="00:10:35.000" title="What Is the Political Philosophy of…" />
+        <psc:chapter start="00:11:17.400" title="Individual freedom" />
+        <psc:chapter start="00:13:05.100" title="Social Justice" />
+        <psc:chapter start="00:15:01.100" title="Respect for diversity and minority…" />
+        <psc:chapter start="00:17:12.000" title="Secularism" />
+        <psc:chapter start="00:19:48.600" title="Rights of Religious Groups" />
+        <psc:chapter start="00:23:14.200" title="Universal franchise" />
+        <psc:chapter start="00:25:21.500" title="Federalism" />
+        <psc:chapter start="00:27:17.500" title="National identity" />
+        <psc:chapter start="00:28:49.900" title="Procedural Achievements" />
+        <psc:chapter start="00:30:36.700" title="Criticisms" />
+        <psc:chapter start="00:36:38.300" title="Limitations" />
+        <psc:chapter start="00:38:01.000" title="Conclusion" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-polity-ch10.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>Political Theory • Ch 01: Political Theory: An Introduction</title>
+      <description>Chapter 1 of NCERT Class 11 Political Science: Political Theory: Political Theory: An Introduction. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Political Theory: An Introduction
+02:03 1.1 What Is Politics?
+07:53 1.2 What Do We Study in Political…
+18:52 1.3 Putting Political Theory to…
+23:57 1.4 Why should We Study Political…
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 1 of NCERT Class 11 Political Science: Political Theory: Political Theory: An Introduction. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Political Theory: An Introduction
+02:03 1.1 What Is Politics?
+07:53 1.2 What Do We Study in Political…
+18:52 1.3 Putting Political Theory to…
+23:57 1.4 Why should We Study Political…
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-political-theory-class11/ch01_political_theory.mp3?v=e6716005" length="33531831" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-political-theory-ch01</guid>
+      <itunes:duration>00:27:56</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Political Theory: An Introduction" />
+        <psc:chapter start="00:02:03.600" title="1.1 What Is Politics?" />
+        <psc:chapter start="00:07:53.300" title="1.2 What Do We Study in Political…" />
+        <psc:chapter start="00:18:52.300" title="1.3 Putting Political Theory to…" />
+        <psc:chapter start="00:23:57.800" title="1.4 Why should We Study Political…" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-political-theory-ch01.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>Political Theory • Ch 02: Freedom</title>
+      <description>Chapter 2 of NCERT Class 11 Political Science: Political Theory: Freedom. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Freedom
+01:59 2.1 the Ideal of Freedom
+05:33 2.2 What is Freedom?
+10:20 The Sources of Constraints
+11:30 Netaji Subhas Chandra Bose on Freedom
+12:39 2.3 Why Do We Need Constraints?
+15:19 Liberalism
+16:40 2.4 Harm Principle
+19:55 The Issue of Dress Code
+23:10 2.5 Negative and Positive Liberty
+27:33 Freedom of Expression
+31:23 Freedom of Expression
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 2 of NCERT Class 11 Political Science: Political Theory: Freedom. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Freedom
+01:59 2.1 the Ideal of Freedom
+05:33 2.2 What is Freedom?
+10:20 The Sources of Constraints
+11:30 Netaji Subhas Chandra Bose on Freedom
+12:39 2.3 Why Do We Need Constraints?
+15:19 Liberalism
+16:40 2.4 Harm Principle
+19:55 The Issue of Dress Code
+23:10 2.5 Negative and Positive Liberty
+27:33 Freedom of Expression
+31:23 Freedom of Expression
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 08:10:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-political-theory-class11/ch02_political_theory.mp3?v=247d0533" length="40971325" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-political-theory-ch02</guid>
+      <itunes:duration>00:34:08</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Freedom" />
+        <psc:chapter start="00:01:59.300" title="2.1 the Ideal of Freedom" />
+        <psc:chapter start="00:05:33.700" title="2.2 What is Freedom?" />
+        <psc:chapter start="00:10:20.900" title="The Sources of Constraints" />
+        <psc:chapter start="00:11:30.900" title="Netaji Subhas Chandra Bose on Freedom" />
+        <psc:chapter start="00:12:39.000" title="2.3 Why Do We Need Constraints?" />
+        <psc:chapter start="00:15:19.800" title="Liberalism" />
+        <psc:chapter start="00:16:40.700" title="2.4 Harm Principle" />
+        <psc:chapter start="00:19:55.600" title="The Issue of Dress Code" />
+        <psc:chapter start="00:23:10.000" title="2.5 Negative and Positive Liberty" />
+        <psc:chapter start="00:27:33.100" title="Freedom of Expression" />
+        <psc:chapter start="00:31:23.200" title="Freedom of Expression" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-political-theory-ch02.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>Political Theory • Ch 03: Equality</title>
+      <description>Chapter 3 of NCERT Class 11 Political Science: Political Theory: Equality. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Equality
+01:06 3.1 Why Does Equality Matter?
+03:23 Fact Sheet on Global Inequalities
+07:57 3.2 What Is Equality?
+10:20 Equality of Opportunities
+11:18 Natural and Social Inequalities
+15:15 3.3 Three Dimensions of Equality
+15:53 Political Equality
+17:08 Social Equality
+19:18 Inequalities in Education
+20:12 Economic Equality
+26:38 Socialism
+29:08 3.4 How Can We Promote Equality?
+29:52 Establishing Formal Equality
+31:30 Equality through Differential Treatment
+32:58 Affirmative Action
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 3 of NCERT Class 11 Political Science: Political Theory: Equality. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Equality
+01:06 3.1 Why Does Equality Matter?
+03:23 Fact Sheet on Global Inequalities
+07:57 3.2 What Is Equality?
+10:20 Equality of Opportunities
+11:18 Natural and Social Inequalities
+15:15 3.3 Three Dimensions of Equality
+15:53 Political Equality
+17:08 Social Equality
+19:18 Inequalities in Education
+20:12 Economic Equality
+26:38 Socialism
+29:08 3.4 How Can We Promote Equality?
+29:52 Establishing Formal Equality
+31:30 Equality through Differential Treatment
+32:58 Affirmative Action
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 08:20:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-political-theory-class11/ch03_political_theory.mp3?v=abf58b3c" length="49866686" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-political-theory-ch03</guid>
+      <itunes:duration>00:41:33</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Equality" />
+        <psc:chapter start="00:01:06.400" title="3.1 Why Does Equality Matter?" />
+        <psc:chapter start="00:03:23.200" title="Fact Sheet on Global Inequalities" />
+        <psc:chapter start="00:07:57.700" title="3.2 What Is Equality?" />
+        <psc:chapter start="00:10:20.200" title="Equality of Opportunities" />
+        <psc:chapter start="00:11:18.800" title="Natural and Social Inequalities" />
+        <psc:chapter start="00:15:15.500" title="3.3 Three Dimensions of Equality" />
+        <psc:chapter start="00:15:53.600" title="Political Equality" />
+        <psc:chapter start="00:17:08.300" title="Social Equality" />
+        <psc:chapter start="00:19:18.800" title="Inequalities in Education" />
+        <psc:chapter start="00:20:12.400" title="Economic Equality" />
+        <psc:chapter start="00:26:38.900" title="Socialism" />
+        <psc:chapter start="00:29:08.000" title="3.4 How Can We Promote Equality?" />
+        <psc:chapter start="00:29:52.700" title="Establishing Formal Equality" />
+        <psc:chapter start="00:31:30.000" title="Equality through Differential Treatment" />
+        <psc:chapter start="00:32:58.900" title="Affirmative Action" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-political-theory-ch03.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>Political Theory • Ch 04: Social Justice</title>
+      <description>Chapter 4 of NCERT Class 11 Political Science: Political Theory: Social Justice. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Social Justice
+01:29 4.1 What is Justice?
+05:14 Equal Treatment for Equals
+07:09 Proportionate Justice
+08:56 Recognition of Special Needs
+13:12 4.2 Just Distribution
+15:52 4.3 John Rawls' Theory of Justice
+21:22 4.4 Pursuing Social Justice
+23:26 Let's Do It
+24:59 Free Markets versus State Intervention
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 4 of NCERT Class 11 Political Science: Political Theory: Social Justice. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Social Justice
+01:29 4.1 What is Justice?
+05:14 Equal Treatment for Equals
+07:09 Proportionate Justice
+08:56 Recognition of Special Needs
+13:12 4.2 Just Distribution
+15:52 4.3 John Rawls' Theory of Justice
+21:22 4.4 Pursuing Social Justice
+23:26 Let's Do It
+24:59 Free Markets versus State Intervention
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 08:30:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-political-theory-class11/ch04_political_theory.mp3?v=16ed6241" length="36415652" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-political-theory-ch04</guid>
+      <itunes:duration>00:30:20</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Social Justice" />
+        <psc:chapter start="00:01:29.100" title="4.1 What is Justice?" />
+        <psc:chapter start="00:05:14.500" title="Equal Treatment for Equals" />
+        <psc:chapter start="00:07:09.700" title="Proportionate Justice" />
+        <psc:chapter start="00:08:56.400" title="Recognition of Special Needs" />
+        <psc:chapter start="00:13:12.900" title="4.2 Just Distribution" />
+        <psc:chapter start="00:15:52.700" title="4.3 John Rawls' Theory of Justice" />
+        <psc:chapter start="00:21:22.500" title="4.4 Pursuing Social Justice" />
+        <psc:chapter start="00:23:26.600" title="Let's Do It" />
+        <psc:chapter start="00:24:59.400" title="Free Markets versus State Intervention" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-political-theory-ch04.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>Political Theory • Ch 05: Rights</title>
+      <description>Chapter 5 of NCERT Class 11 Political Science: Political Theory: Rights. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Rights
+01:11 5.1 What Are Rights?
+04:32 5.2 Where Do Rights Come from?
+06:17 Kant on Human Dignity
+10:13 5.3 Legal Rights and the State
+14:39 5.4 Kinds of Rights
+17:37 5.5 Rights and Responsibilities
+21:51 Preamble
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 5 of NCERT Class 11 Political Science: Political Theory: Rights. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Rights
+01:11 5.1 What Are Rights?
+04:32 5.2 Where Do Rights Come from?
+06:17 Kant on Human Dignity
+10:13 5.3 Legal Rights and the State
+14:39 5.4 Kinds of Rights
+17:37 5.5 Rights and Responsibilities
+21:51 Preamble
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 08:40:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-political-theory-class11/ch05_political_theory.mp3?v=544bb2aa" length="29310204" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-political-theory-ch05</guid>
+      <itunes:duration>00:24:25</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Rights" />
+        <psc:chapter start="00:01:11.300" title="5.1 What Are Rights?" />
+        <psc:chapter start="00:04:32.400" title="5.2 Where Do Rights Come from?" />
+        <psc:chapter start="00:06:17.300" title="Kant on Human Dignity" />
+        <psc:chapter start="00:10:13.000" title="5.3 Legal Rights and the State" />
+        <psc:chapter start="00:14:39.700" title="5.4 Kinds of Rights" />
+        <psc:chapter start="00:17:37.000" title="5.5 Rights and Responsibilities" />
+        <psc:chapter start="00:21:51.300" title="Preamble" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-political-theory-ch05.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>Political Theory • Ch 06: Citizenship</title>
+      <description>Chapter 6 of NCERT Class 11 Political Science: Political Theory: Citizenship. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Citizenship
+01:19 6.1 Introduction
+04:53 6.2 Full and Equal Membership
+07:10 Martin Luther King
+12:13 6.3 Equal Rights
+18:52 6.4 Citizen and Nation
+25:48 6.5 Universal Citizenship
+29:42 6.6 Global Citizenship
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 6 of NCERT Class 11 Political Science: Political Theory: Citizenship. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Citizenship
+01:19 6.1 Introduction
+04:53 6.2 Full and Equal Membership
+07:10 Martin Luther King
+12:13 6.3 Equal Rights
+18:52 6.4 Citizen and Nation
+25:48 6.5 Universal Citizenship
+29:42 6.6 Global Citizenship
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 08:50:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-political-theory-class11/ch06_political_theory.mp3?v=c1882104" length="40444769" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-political-theory-ch06</guid>
+      <itunes:duration>00:33:42</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Citizenship" />
+        <psc:chapter start="00:01:19.200" title="6.1 Introduction" />
+        <psc:chapter start="00:04:53.300" title="6.2 Full and Equal Membership" />
+        <psc:chapter start="00:07:10.700" title="Martin Luther King" />
+        <psc:chapter start="00:12:13.600" title="6.3 Equal Rights" />
+        <psc:chapter start="00:18:52.300" title="6.4 Citizen and Nation" />
+        <psc:chapter start="00:25:48.600" title="6.5 Universal Citizenship" />
+        <psc:chapter start="00:29:42.200" title="6.6 Global Citizenship" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-political-theory-ch06.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>Political Theory • Ch 07: Nationalism</title>
+      <description>Chapter 7 of NCERT Class 11 Political Science: Political Theory: Nationalism. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Nationalism
+00:41 7.1 Introducing Nationalism
+05:23 7.2 Nations and Nationalism
+07:26 Shared Beliefs
+08:28 History
+09:35 Territory
+10:47 Shared Political Ideals
+12:09 Common Political Identity
+14:57 7.3 National Self-determination
+16:59 Demand for National…
+22:08 7.4 Nationalism and Pluralism
+24:03 Tagore's Critique of Nationalism
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 7 of NCERT Class 11 Political Science: Political Theory: Nationalism. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Nationalism
+00:41 7.1 Introducing Nationalism
+05:23 7.2 Nations and Nationalism
+07:26 Shared Beliefs
+08:28 History
+09:35 Territory
+10:47 Shared Political Ideals
+12:09 Common Political Identity
+14:57 7.3 National Self-determination
+16:59 Demand for National…
+22:08 7.4 Nationalism and Pluralism
+24:03 Tagore's Critique of Nationalism
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-political-theory-class11/ch07_political_theory.mp3?v=04ee87e4" length="33376769" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-political-theory-ch07</guid>
+      <itunes:duration>00:27:48</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Nationalism" />
+        <psc:chapter start="00:00:41.300" title="7.1 Introducing Nationalism" />
+        <psc:chapter start="00:05:23.000" title="7.2 Nations and Nationalism" />
+        <psc:chapter start="00:07:26.400" title="Shared Beliefs" />
+        <psc:chapter start="00:08:28.700" title="History" />
+        <psc:chapter start="00:09:35.000" title="Territory" />
+        <psc:chapter start="00:10:47.200" title="Shared Political Ideals" />
+        <psc:chapter start="00:12:09.600" title="Common Political Identity" />
+        <psc:chapter start="00:14:57.400" title="7.3 National Self-determination" />
+        <psc:chapter start="00:16:59.900" title="Demand for National…" />
+        <psc:chapter start="00:22:08.400" title="7.4 Nationalism and Pluralism" />
+        <psc:chapter start="00:24:03.300" title="Tagore's Critique of Nationalism" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-political-theory-ch07.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>Political Theory • Ch 08: Secularism</title>
+      <description>Chapter 8 of NCERT Class 11 Political Science: Political Theory: Secularism. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Secularism
+01:40 8.1 What Is Secularism?
+02:24 Inter-religious Domination
+04:08 Intra-religious Domination
+07:08 8.2 Secular State
+10:59 8.3 the Western Model of Secularism
+13:56 Kemal Ataturk's Secularism
+15:33 8.4 the Indian Model of Secularism
+22:31 8.5 Criticisms of Indian Secularism
+23:34 Western Import
+25:33 Minoritism
+29:10 Interventionist
+31:23 Vote Bank Politics
+34:34 Impossible Project
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 8 of NCERT Class 11 Political Science: Political Theory: Secularism. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+Chapters
+00:00 Secularism
+01:40 8.1 What Is Secularism?
+02:24 Inter-religious Domination
+04:08 Intra-religious Domination
+07:08 8.2 Secular State
+10:59 8.3 the Western Model of Secularism
+13:56 Kemal Ataturk's Secularism
+15:33 8.4 the Indian Model of Secularism
+22:31 8.5 Criticisms of Indian Secularism
+23:34 Western Import
+25:33 Minoritism
+29:10 Interventionist
+31:23 Vote Bank Politics
+34:34 Impossible Project
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 09:10:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-political-theory-class11/ch08_political_theory.mp3?v=578bcf2e" length="43844608" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-political-theory-ch08</guid>
+      <itunes:duration>00:36:32</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Secularism" />
+        <psc:chapter start="00:01:40.900" title="8.1 What Is Secularism?" />
+        <psc:chapter start="00:02:24.100" title="Inter-religious Domination" />
+        <psc:chapter start="00:04:08.900" title="Intra-religious Domination" />
+        <psc:chapter start="00:07:08.200" title="8.2 Secular State" />
+        <psc:chapter start="00:10:59.000" title="8.3 the Western Model of Secularism" />
+        <psc:chapter start="00:13:56.100" title="Kemal Ataturk's Secularism" />
+        <psc:chapter start="00:15:33.000" title="8.4 the Indian Model of Secularism" />
+        <psc:chapter start="00:22:31.800" title="8.5 Criticisms of Indian Secularism" />
+        <psc:chapter start="00:23:34.200" title="Western Import" />
+        <psc:chapter start="00:25:33.000" title="Minoritism" />
+        <psc:chapter start="00:29:10.900" title="Interventionist" />
+        <psc:chapter start="00:31:23.800" title="Vote Bank Politics" />
+        <psc:chapter start="00:34:34.900" title="Impossible Project" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-political-theory-ch08.json" type="application/json+chapters" />
     </item>
   </channel>
 </rss>

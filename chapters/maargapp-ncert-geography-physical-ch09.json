@@ -1,0 +1,57 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Atmospheric Circulation and Weather…"
+  },
+  {
+   "startTime": 76.0,
+   "title": "Atmospheric Pressure"
+  },
+  {
+   "startTime": 165.0,
+   "title": "Table 9.1 : Standard Pressure and…"
+  },
+  {
+   "startTime": 333.7,
+   "title": "Forces Affecting the Velocity and…"
+  },
+  {
+   "startTime": 489.0,
+   "title": "Pressure and Wind"
+  },
+  {
+   "startTime": 542.0,
+   "title": "Table 9.2 : Pattern of Wind Direction…"
+  },
+  {
+   "startTime": 618.5,
+   "title": "General circulation of the atmosphere"
+  },
+  {
+   "startTime": 788.6,
+   "title": "General Atmospheric Circulation and…"
+  },
+  {
+   "startTime": 943.7,
+   "title": "Mountain and Valley Winds"
+  },
+  {
+   "startTime": 995.8,
+   "title": "Air Masses"
+  },
+  {
+   "startTime": 1074.3,
+   "title": "Fronts"
+  },
+  {
+   "startTime": 1268.1,
+   "title": "Tropical Cyclones"
+  },
+  {
+   "startTime": 1451.6,
+   "title": "Thunderstorms and Tornadoes"
+  }
+ ]
+}

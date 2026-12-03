@@ -1,0 +1,45 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Social Justice"
+  },
+  {
+   "startTime": 89.1,
+   "title": "4.1 What is Justice?"
+  },
+  {
+   "startTime": 314.5,
+   "title": "Equal Treatment for Equals"
+  },
+  {
+   "startTime": 429.7,
+   "title": "Proportionate Justice"
+  },
+  {
+   "startTime": 536.4,
+   "title": "Recognition of Special Needs"
+  },
+  {
+   "startTime": 792.9,
+   "title": "4.2 Just Distribution"
+  },
+  {
+   "startTime": 952.7,
+   "title": "4.3 John Rawls' Theory of Justice"
+  },
+  {
+   "startTime": 1282.5,
+   "title": "4.4 Pursuing Social Justice"
+  },
+  {
+   "startTime": 1406.6,
+   "title": "Let's Do It"
+  },
+  {
+   "startTime": 1499.4,
+   "title": "Free Markets versus State Intervention"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Water (Oceans)"
+  },
+  {
+   "startTime": 40.0,
+   "title": "Hydrological Cycle"
+  },
+  {
+   "startTime": 184.9,
+   "title": "Relief of the Ocean Floor"
+  },
+  {
+   "startTime": 360.2,
+   "title": "Continental Slope"
+  },
+  {
+   "startTime": 484.2,
+   "title": "Seamount"
+  },
+  {
+   "startTime": 558.0,
+   "title": "Temperature of Ocean Waters"
+  },
+  {
+   "startTime": 896.1,
+   "title": "Salinity of Ocean Waters"
+  },
+  {
+   "startTime": 978.2,
+   "title": "Highest salinity in water bodies"
+  },
+  {
+   "startTime": 1134.3,
+   "title": "Vertical Distribution of Salinity"
+  }
+ ]
+}

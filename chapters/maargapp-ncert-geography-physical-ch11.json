@@ -1,0 +1,49 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "World Climate and Climate Change"
+  },
+  {
+   "startTime": 42.3,
+   "title": "Koeppen's Scheme of Classification of…"
+  },
+  {
+   "startTime": 156.6,
+   "title": "Table 11.1 : Climatic Groups…"
+  },
+  {
+   "startTime": 201.2,
+   "title": "Table 11.2 : Climatic Types According…"
+  },
+  {
+   "startTime": 351.9,
+   "title": "Tropical Monsoon Climate (Am)"
+  },
+  {
+   "startTime": 512.4,
+   "title": "Subtropical Steppe (BSh) and…"
+  },
+  {
+   "startTime": 677.5,
+   "title": "Humid Subtropical (Cfa) Climate"
+  },
+  {
+   "startTime": 807.5,
+   "title": "Cold Climate with Humid Winters (Df)"
+  },
+  {
+   "startTime": 933.5,
+   "title": "Climate Change"
+  },
+  {
+   "startTime": 1122.0,
+   "title": "Causes of Climate Change"
+  },
+  {
+   "startTime": 1303.3,
+   "title": "Greenhouse Gases(GHGs)"
+  }
+ ]
+}

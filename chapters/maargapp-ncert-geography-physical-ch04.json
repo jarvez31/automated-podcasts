@@ -1,0 +1,69 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Distribution of Oceans and Continents"
+  },
+  {
+   "startTime": 68.9,
+   "title": "Continental Drift"
+  },
+  {
+   "startTime": 170.5,
+   "title": "Evidence in Support of the…"
+  },
+  {
+   "startTime": 302.1,
+   "title": "Distribution of Fossils"
+  },
+  {
+   "startTime": 348.9,
+   "title": "Force for Drifting"
+  },
+  {
+   "startTime": 396.1,
+   "title": "Post-drift Studies"
+  },
+  {
+   "startTime": 519.6,
+   "title": "Ocean Floor Configuration"
+  },
+  {
+   "startTime": 574.8,
+   "title": "Abyssal Plains"
+  },
+  {
+   "startTime": 624.0,
+   "title": "Distribution of Earthquakes and…"
+  },
+  {
+   "startTime": 695.0,
+   "title": "Concept of Sea Floor Spreading"
+  },
+  {
+   "startTime": 859.8,
+   "title": "Plate Tectonics"
+  },
+  {
+   "startTime": 1080.1,
+   "title": "Divergent Boundaries"
+  },
+  {
+   "startTime": 1127.1,
+   "title": "Transform Boundaries"
+  },
+  {
+   "startTime": 1164.8,
+   "title": "Rates of Plate Movement"
+  },
+  {
+   "startTime": 1197.3,
+   "title": "Force for the Plate Movement"
+  },
+  {
+   "startTime": 1271.8,
+   "title": "Movement of the Indian Plate"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Biodiversity and Conservation"
+  },
+  {
+   "startTime": 173.9,
+   "title": "Genetic Diversity"
+  },
+  {
+   "startTime": 217.0,
+   "title": "Species Diversity"
+  },
+  {
+   "startTime": 270.7,
+   "title": "Importance of Biodiversity"
+  },
+  {
+   "startTime": 421.1,
+   "title": "Scientific Role of Biodiversity"
+  },
+  {
+   "startTime": 475.8,
+   "title": "Loss of Biodiversity"
+  },
+  {
+   "startTime": 595.8,
+   "title": "Endangered Species"
+  },
+  {
+   "startTime": 635.4,
+   "title": "Conservation of Biodiversity"
+  }
+ ]
+}

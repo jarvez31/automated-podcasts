@@ -1,0 +1,57 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Geomorphic Processes"
+  },
+  {
+   "startTime": 213.4,
+   "title": "Geomorphic Processes"
+  },
+  {
+   "startTime": 363.3,
+   "title": "Endogenic Processes"
+  },
+  {
+   "startTime": 500.2,
+   "title": "Exogenic Processes"
+  },
+  {
+   "startTime": 794.3,
+   "title": "Weathering"
+  },
+  {
+   "startTime": 920.5,
+   "title": "Physical Weathering Processes"
+  },
+  {
+   "startTime": 1066.0,
+   "title": "Significance of Weathering"
+  },
+  {
+   "startTime": 1147.5,
+   "title": "Mass Movements"
+  },
+  {
+   "startTime": 1310.2,
+   "title": "Landslides"
+  },
+  {
+   "startTime": 1477.2,
+   "title": "Erosion and Deposition"
+  },
+  {
+   "startTime": 1660.8,
+   "title": "Soil Formation"
+  },
+  {
+   "startTime": 1790.1,
+   "title": "Parent Material"
+  },
+  {
+   "startTime": 2004.6,
+   "title": "Biological Activity"
+  }
+ ]
+}

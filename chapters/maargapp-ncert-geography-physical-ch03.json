@@ -1,0 +1,73 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Interior of the Earth"
+  },
+  {
+   "startTime": 111.1,
+   "title": "Sources of Information about the…"
+  },
+  {
+   "startTime": 150.1,
+   "title": "Direct Sources"
+  },
+  {
+   "startTime": 224.5,
+   "title": "Indirect Sources"
+  },
+  {
+   "startTime": 380.7,
+   "title": "Earthquake"
+  },
+  {
+   "startTime": 456.9,
+   "title": "Earthquake Waves"
+  },
+  {
+   "startTime": 603.8,
+   "title": "Propagation of Earthquake Waves"
+  },
+  {
+   "startTime": 749.2,
+   "title": "Types of Earthquakes"
+  },
+  {
+   "startTime": 797.7,
+   "title": "Measuring Earthquakes"
+  },
+  {
+   "startTime": 831.3,
+   "title": "Effects of Earthquake"
+  },
+  {
+   "startTime": 898.5,
+   "title": "Frequency of Earthquake Occurrences"
+  },
+  {
+   "startTime": 934.9,
+   "title": "Structure of the Earth"
+  },
+  {
+   "startTime": 969.2,
+   "title": "The Mantle"
+  },
+  {
+   "startTime": 1012.0,
+   "title": "The Core"
+  },
+  {
+   "startTime": 1106.5,
+   "title": "Volcanoes"
+  },
+  {
+   "startTime": 1246.2,
+   "title": "Mid-ocean Ridge Volcanoes"
+  },
+  {
+   "startTime": 1367.4,
+   "title": "Lapolith, Phacolith and Sills"
+  }
+ ]
+}

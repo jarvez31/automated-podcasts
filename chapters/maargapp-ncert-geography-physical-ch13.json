@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Movements of Ocean Water"
+  },
+  {
+   "startTime": 72.9,
+   "title": "Waves"
+  },
+  {
+   "startTime": 197.6,
+   "title": "Characteristics of Waves"
+  },
+  {
+   "startTime": 243.7,
+   "title": "Tides"
+  },
+  {
+   "startTime": 392.6,
+   "title": "Tides of Bay of Fundy, Canada"
+  },
+  {
+   "startTime": 619.2,
+   "title": "Importance of Tides"
+  },
+  {
+   "startTime": 670.3,
+   "title": "Ocean Currents"
+  },
+  {
+   "startTime": 831.2,
+   "title": "Types of Ocean Currents"
+  },
+  {
+   "startTime": 1001.6,
+   "title": "Effects of Ocean Currents"
+  }
+ ]
+}

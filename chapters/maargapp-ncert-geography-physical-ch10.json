@@ -1,0 +1,29 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Water in the Atmosphere"
+  },
+  {
+   "startTime": 123.3,
+   "title": "Evaporation and Condensation"
+  },
+  {
+   "startTime": 275.2,
+   "title": "Dew"
+  },
+  {
+   "startTime": 411.6,
+   "title": "Clouds"
+  },
+  {
+   "startTime": 525.5,
+   "title": "Precipitation"
+  },
+  {
+   "startTime": 678.6,
+   "title": "Orographic Rain"
+  }
+ ]
+}
