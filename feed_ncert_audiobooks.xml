@@ -1,10 +1,17 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:psc="http://podlove.org/simple-chapters" version="2.0">
   <channel>
-    <title>UPSC NCERT Polity Audiobooks | Maarg</title>
+    <title>UPSC NCERT Audiobooks | Maarg</title>
     <link>https://github.com/jarvez31/automated-podcasts</link>
-    <description>Polity NCERTs for UPSC Civil Services (IAS, IPS, IFS) aspirants, read word for word from the textbooks, one episode per chapter, with chapter markers for every section. Season 1: NCERT Class 11 Political Science: Indian Constitution at Work; Season 2: NCERT Class 11 Political Science: Political Theory.
+    <description>NCERT textbooks for UPSC Civil Services (IAS, IPS, IFS) aspirants, read word for word: Polity, Geography, History, Economics and Sociology. One season per book, one episode per chapter, with chapter markers for every section. Each book also has its own Spotify playlist, in order.
 
+Polity (all books: https://open.spotify.com/playlist/5dyH1IbJkcTnTlA905ZFu4)
+Season 1: NCERT Class 11 Political Science: Indian Constitution at Work https://open.spotify.com/playlist/2iPHiLHH0VOmrmJfD58eBL
+Season 2: NCERT Class 11 Political Science: Political Theory https://open.spotify.com/playlist/508EEJMNqr7LLPEY3cSofq
+
+Geography
+Season 3: NCERT Class 11 Geography: Fundamentals of Physical Geography https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+Season 4: NCERT Class 11 Geography: India Physical Environment https://open.spotify.com/playlist/5DDgt5d9HLpt8CM6GcvF8y
 Educational Fair Use Notice: Produced under Section 52 of the Indian Copyright Act for educational study. Content sourced from the NCERT curriculum. Maargapp is an independent educational brand.</description>
     <language>en</language>
     <itunes:author>Maargapp</itunes:author>
@@ -21,12 +28,14 @@ Educational Fair Use Notice: Produced under Section 52 of the Indian Copyright A
     <itunes:image href="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/audiobooks_cover_v2.jpg" />
     <image>
       <url>https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/audiobooks_cover_v2.jpg</url>
-      <title>UPSC NCERT Polity Audiobooks | Maarg</title>
+      <title>UPSC NCERT Audiobooks | Maarg</title>
       <link>https://github.com/jarvez31/automated-podcasts</link>
     </image>
     <item>
       <title>Indian Constitution at Work • Ch 01: Constitution: Why and How?</title>
       <description>Chapter 1 of NCERT Class 11 Political Science: Indian Constitution at Work: Constitution: Why and How?. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/2iPHiLHH0VOmrmJfD58eBL
 
 Chapters
 00:00 Constitution: Why and How?
@@ -53,6 +62,8 @@ Chapters
 
 Follow @maargapp on Instagram.</description>
       <itunes:summary>Chapter 1 of NCERT Class 11 Political Science: Indian Constitution at Work: Constitution: Why and How?. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/2iPHiLHH0VOmrmJfD58eBL
 
 Chapters
 00:00 Constitution: Why and How?
@@ -83,6 +94,7 @@ Follow @maargapp on Instagram.</itunes:summary>
       <guid isPermaLink="false">maargapp-ncert-polity-ch01</guid>
       <itunes:duration>00:42:45</itunes:duration>
       <itunes:season>1</itunes:season>
+      <podcast:season name="Indian Constitution at Work">1</podcast:season>
       <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -115,6 +127,8 @@ Follow @maargapp on Instagram.</itunes:summary>
       <title>Indian Constitution at Work • Ch 02: Rights in the Indian Constitution</title>
       <description>Chapter 2 of NCERT Class 11 Political Science: Indian Constitution at Work: Rights in the Indian Constitution. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
 
+The whole book in order: https://open.spotify.com/playlist/2iPHiLHH0VOmrmJfD58eBL
+
 Chapters
 00:00 Rights in the Indian Constitution
 00:49 The Importance of Rights
@@ -146,6 +160,8 @@ Chapters
 
 Follow @maargapp on Instagram.</description>
       <itunes:summary>Chapter 2 of NCERT Class 11 Political Science: Indian Constitution at Work: Rights in the Indian Constitution. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/2iPHiLHH0VOmrmJfD58eBL
 
 Chapters
 00:00 Rights in the Indian Constitution
@@ -182,6 +198,7 @@ Follow @maargapp on Instagram.</itunes:summary>
       <guid isPermaLink="false">maargapp-ncert-polity-ch02</guid>
       <itunes:duration>00:40:18</itunes:duration>
       <itunes:season>1</itunes:season>
+      <podcast:season name="Indian Constitution at Work">1</podcast:season>
       <itunes:episode>2</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -220,6 +237,8 @@ Follow @maargapp on Instagram.</itunes:summary>
       <title>Indian Constitution at Work • Ch 03: Election and Representation</title>
       <description>Chapter 3 of NCERT Class 11 Political Science: Indian Constitution at Work: Election and Representation. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
 
+The whole book in order: https://open.spotify.com/playlist/2iPHiLHH0VOmrmJfD58eBL
+
 Chapters
 00:00 Election and Representation
 01:43 Elections and Democracy
@@ -240,6 +259,8 @@ Chapters
 
 Follow @maargapp on Instagram.</description>
       <itunes:summary>Chapter 3 of NCERT Class 11 Political Science: Indian Constitution at Work: Election and Representation. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/2iPHiLHH0VOmrmJfD58eBL
 
 Chapters
 00:00 Election and Representation
@@ -265,6 +286,7 @@ Follow @maargapp on Instagram.</itunes:summary>
       <guid isPermaLink="false">maargapp-ncert-polity-ch03</guid>
       <itunes:duration>00:46:23</itunes:duration>
       <itunes:season>1</itunes:season>
+      <podcast:season name="Indian Constitution at Work">1</podcast:season>
       <itunes:episode>3</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -292,6 +314,8 @@ Follow @maargapp on Instagram.</itunes:summary>
       <title>Indian Constitution at Work • Ch 04: Executive</title>
       <description>Chapter 4 of NCERT Class 11 Political Science: Indian Constitution at Work: Executive. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
 
+The whole book in order: https://open.spotify.com/playlist/2iPHiLHH0VOmrmJfD58eBL
+
 Chapters
 00:00 Executive
 00:54 What Is an Executive?
@@ -309,6 +333,8 @@ Chapters
 
 Follow @maargapp on Instagram.</description>
       <itunes:summary>Chapter 4 of NCERT Class 11 Political Science: Indian Constitution at Work: Executive. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/2iPHiLHH0VOmrmJfD58eBL
 
 Chapters
 00:00 Executive
@@ -331,6 +357,7 @@ Follow @maargapp on Instagram.</itunes:summary>
       <guid isPermaLink="false">maargapp-ncert-polity-ch04</guid>
       <itunes:duration>00:37:18</itunes:duration>
       <itunes:season>1</itunes:season>
+      <podcast:season name="Indian Constitution at Work">1</podcast:season>
       <itunes:episode>4</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -355,6 +382,8 @@ Follow @maargapp on Instagram.</itunes:summary>
       <title>Indian Constitution at Work • Ch 05: Legislature</title>
       <description>Chapter 5 of NCERT Class 11 Political Science: Indian Constitution at Work: Legislature. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
 
+The whole book in order: https://open.spotify.com/playlist/2iPHiLHH0VOmrmJfD58eBL
+
 Chapters
 00:00 Legislature
 00:36 Why Do We Need a Parliament?
@@ -375,6 +404,8 @@ Chapters
 
 Follow @maargapp on Instagram.</description>
       <itunes:summary>Chapter 5 of NCERT Class 11 Political Science: Indian Constitution at Work: Legislature. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/2iPHiLHH0VOmrmJfD58eBL
 
 Chapters
 00:00 Legislature
@@ -400,6 +431,7 @@ Follow @maargapp on Instagram.</itunes:summary>
       <guid isPermaLink="false">maargapp-ncert-polity-ch05</guid>
       <itunes:duration>00:34:59</itunes:duration>
       <itunes:season>1</itunes:season>
+      <podcast:season name="Indian Constitution at Work">1</podcast:season>
       <itunes:episode>5</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -427,6 +459,8 @@ Follow @maargapp on Instagram.</itunes:summary>
       <title>Indian Constitution at Work • Ch 06: Judiciary</title>
       <description>Chapter 6 of NCERT Class 11 Political Science: Indian Constitution at Work: Judiciary. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
 
+The whole book in order: https://open.spotify.com/playlist/2iPHiLHH0VOmrmJfD58eBL
+
 Chapters
 00:00 Judiciary
 00:48 Why Do We Need an Independent…
@@ -448,6 +482,8 @@ Chapters
 
 Follow @maargapp on Instagram.</description>
       <itunes:summary>Chapter 6 of NCERT Class 11 Political Science: Indian Constitution at Work: Judiciary. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/2iPHiLHH0VOmrmJfD58eBL
 
 Chapters
 00:00 Judiciary
@@ -474,6 +510,7 @@ Follow @maargapp on Instagram.</itunes:summary>
       <guid isPermaLink="false">maargapp-ncert-polity-ch06</guid>
       <itunes:duration>00:34:39</itunes:duration>
       <itunes:season>1</itunes:season>
+      <podcast:season name="Indian Constitution at Work">1</podcast:season>
       <itunes:episode>6</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -502,6 +539,8 @@ Follow @maargapp on Instagram.</itunes:summary>
       <title>Indian Constitution at Work • Ch 07: Federalism</title>
       <description>Chapter 7 of NCERT Class 11 Political Science: Indian Constitution at Work: Federalism. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
 
+The whole book in order: https://open.spotify.com/playlist/2iPHiLHH0VOmrmJfD58eBL
+
 Chapters
 00:00 Federalism
 01:18 What Is Federalism?
@@ -523,6 +562,8 @@ Chapters
 
 Follow @maargapp on Instagram.</description>
       <itunes:summary>Chapter 7 of NCERT Class 11 Political Science: Indian Constitution at Work: Federalism. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/2iPHiLHH0VOmrmJfD58eBL
 
 Chapters
 00:00 Federalism
@@ -549,6 +590,7 @@ Follow @maargapp on Instagram.</itunes:summary>
       <guid isPermaLink="false">maargapp-ncert-polity-ch07</guid>
       <itunes:duration>00:37:37</itunes:duration>
       <itunes:season>1</itunes:season>
+      <podcast:season name="Indian Constitution at Work">1</podcast:season>
       <itunes:episode>7</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -577,6 +619,8 @@ Follow @maargapp on Instagram.</itunes:summary>
       <title>Indian Constitution at Work • Ch 08: Local Governments</title>
       <description>Chapter 8 of NCERT Class 11 Political Science: Indian Constitution at Work: Local Governments. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
 
+The whole book in order: https://open.spotify.com/playlist/2iPHiLHH0VOmrmJfD58eBL
+
 Chapters
 00:00 Local Governments
 00:34 Why Local Governments?
@@ -593,6 +637,8 @@ Chapters
 
 Follow @maargapp on Instagram.</description>
       <itunes:summary>Chapter 8 of NCERT Class 11 Political Science: Indian Constitution at Work: Local Governments. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/2iPHiLHH0VOmrmJfD58eBL
 
 Chapters
 00:00 Local Governments
@@ -614,6 +660,7 @@ Follow @maargapp on Instagram.</itunes:summary>
       <guid isPermaLink="false">maargapp-ncert-polity-ch08</guid>
       <itunes:duration>00:30:23</itunes:duration>
       <itunes:season>1</itunes:season>
+      <podcast:season name="Indian Constitution at Work">1</podcast:season>
       <itunes:episode>8</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -637,6 +684,8 @@ Follow @maargapp on Instagram.</itunes:summary>
       <title>Indian Constitution at Work • Ch 09: Constitution as a Living Document</title>
       <description>Chapter 9 of NCERT Class 11 Political Science: Indian Constitution at Work: Constitution as a Living Document. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
 
+The whole book in order: https://open.spotify.com/playlist/2iPHiLHH0VOmrmJfD58eBL
+
 Chapters
 00:00 Constitution as a Living Document
 06:01 How to Amend the Constitution?
@@ -655,6 +704,8 @@ Chapters
 
 Follow @maargapp on Instagram.</description>
       <itunes:summary>Chapter 9 of NCERT Class 11 Political Science: Indian Constitution at Work: Constitution as a Living Document. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/2iPHiLHH0VOmrmJfD58eBL
 
 Chapters
 00:00 Constitution as a Living Document
@@ -678,6 +729,7 @@ Follow @maargapp on Instagram.</itunes:summary>
       <guid isPermaLink="false">maargapp-ncert-polity-ch09</guid>
       <itunes:duration>00:41:00</itunes:duration>
       <itunes:season>1</itunes:season>
+      <podcast:season name="Indian Constitution at Work">1</podcast:season>
       <itunes:episode>9</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -703,6 +755,8 @@ Follow @maargapp on Instagram.</itunes:summary>
       <title>Indian Constitution at Work • Ch 10: The Philosophy of the Constitution</title>
       <description>Chapter 10 of NCERT Class 11 Political Science: Indian Constitution at Work: The Philosophy of the Constitution. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
 
+The whole book in order: https://open.spotify.com/playlist/2iPHiLHH0VOmrmJfD58eBL
+
 Chapters
 00:00 The Philosophy of the Constitution
 01:27 What Is Meant by Philosophy of the…
@@ -724,6 +778,8 @@ Chapters
 
 Follow @maargapp on Instagram.</description>
       <itunes:summary>Chapter 10 of NCERT Class 11 Political Science: Indian Constitution at Work: The Philosophy of the Constitution. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/2iPHiLHH0VOmrmJfD58eBL
 
 Chapters
 00:00 The Philosophy of the Constitution
@@ -750,6 +806,7 @@ Follow @maargapp on Instagram.</itunes:summary>
       <guid isPermaLink="false">maargapp-ncert-polity-ch10</guid>
       <itunes:duration>00:40:53</itunes:duration>
       <itunes:season>1</itunes:season>
+      <podcast:season name="Indian Constitution at Work">1</podcast:season>
       <itunes:episode>10</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -778,6 +835,8 @@ Follow @maargapp on Instagram.</itunes:summary>
       <title>Political Theory • Ch 01: Political Theory: An Introduction</title>
       <description>Chapter 1 of NCERT Class 11 Political Science: Political Theory: Political Theory: An Introduction. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
 
+The whole book in order: https://open.spotify.com/playlist/508EEJMNqr7LLPEY3cSofq
+
 Chapters
 00:00 Political Theory: An Introduction
 02:03 1.1 What Is Politics?
@@ -787,6 +846,8 @@ Chapters
 
 Follow @maargapp on Instagram.</description>
       <itunes:summary>Chapter 1 of NCERT Class 11 Political Science: Political Theory: Political Theory: An Introduction. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/508EEJMNqr7LLPEY3cSofq
 
 Chapters
 00:00 Political Theory: An Introduction
@@ -801,6 +862,7 @@ Follow @maargapp on Instagram.</itunes:summary>
       <guid isPermaLink="false">maargapp-ncert-political-theory-ch01</guid>
       <itunes:duration>00:27:56</itunes:duration>
       <itunes:season>2</itunes:season>
+      <podcast:season name="Political Theory">2</podcast:season>
       <itunes:episode>1</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -816,6 +878,8 @@ Follow @maargapp on Instagram.</itunes:summary>
     <item>
       <title>Political Theory • Ch 02: Freedom</title>
       <description>Chapter 2 of NCERT Class 11 Political Science: Political Theory: Freedom. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/508EEJMNqr7LLPEY3cSofq
 
 Chapters
 00:00 Freedom
@@ -833,6 +897,8 @@ Chapters
 
 Follow @maargapp on Instagram.</description>
       <itunes:summary>Chapter 2 of NCERT Class 11 Political Science: Political Theory: Freedom. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/508EEJMNqr7LLPEY3cSofq
 
 Chapters
 00:00 Freedom
@@ -854,6 +920,7 @@ Follow @maargapp on Instagram.</itunes:summary>
       <guid isPermaLink="false">maargapp-ncert-political-theory-ch02</guid>
       <itunes:duration>00:34:08</itunes:duration>
       <itunes:season>2</itunes:season>
+      <podcast:season name="Political Theory">2</podcast:season>
       <itunes:episode>2</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -877,6 +944,8 @@ Follow @maargapp on Instagram.</itunes:summary>
       <title>Political Theory • Ch 03: Equality</title>
       <description>Chapter 3 of NCERT Class 11 Political Science: Political Theory: Equality. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
 
+The whole book in order: https://open.spotify.com/playlist/508EEJMNqr7LLPEY3cSofq
+
 Chapters
 00:00 Equality
 01:06 3.1 Why Does Equality Matter?
@@ -897,6 +966,8 @@ Chapters
 
 Follow @maargapp on Instagram.</description>
       <itunes:summary>Chapter 3 of NCERT Class 11 Political Science: Political Theory: Equality. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/508EEJMNqr7LLPEY3cSofq
 
 Chapters
 00:00 Equality
@@ -922,6 +993,7 @@ Follow @maargapp on Instagram.</itunes:summary>
       <guid isPermaLink="false">maargapp-ncert-political-theory-ch03</guid>
       <itunes:duration>00:41:33</itunes:duration>
       <itunes:season>2</itunes:season>
+      <podcast:season name="Political Theory">2</podcast:season>
       <itunes:episode>3</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -949,6 +1021,8 @@ Follow @maargapp on Instagram.</itunes:summary>
       <title>Political Theory • Ch 04: Social Justice</title>
       <description>Chapter 4 of NCERT Class 11 Political Science: Political Theory: Social Justice. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
 
+The whole book in order: https://open.spotify.com/playlist/508EEJMNqr7LLPEY3cSofq
+
 Chapters
 00:00 Social Justice
 01:29 4.1 What is Justice?
@@ -963,6 +1037,8 @@ Chapters
 
 Follow @maargapp on Instagram.</description>
       <itunes:summary>Chapter 4 of NCERT Class 11 Political Science: Political Theory: Social Justice. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/508EEJMNqr7LLPEY3cSofq
 
 Chapters
 00:00 Social Justice
@@ -982,6 +1058,7 @@ Follow @maargapp on Instagram.</itunes:summary>
       <guid isPermaLink="false">maargapp-ncert-political-theory-ch04</guid>
       <itunes:duration>00:30:20</itunes:duration>
       <itunes:season>2</itunes:season>
+      <podcast:season name="Political Theory">2</podcast:season>
       <itunes:episode>4</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -1003,6 +1080,8 @@ Follow @maargapp on Instagram.</itunes:summary>
       <title>Political Theory • Ch 05: Rights</title>
       <description>Chapter 5 of NCERT Class 11 Political Science: Political Theory: Rights. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
 
+The whole book in order: https://open.spotify.com/playlist/508EEJMNqr7LLPEY3cSofq
+
 Chapters
 00:00 Rights
 01:11 5.1 What Are Rights?
@@ -1015,6 +1094,8 @@ Chapters
 
 Follow @maargapp on Instagram.</description>
       <itunes:summary>Chapter 5 of NCERT Class 11 Political Science: Political Theory: Rights. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/508EEJMNqr7LLPEY3cSofq
 
 Chapters
 00:00 Rights
@@ -1032,6 +1113,7 @@ Follow @maargapp on Instagram.</itunes:summary>
       <guid isPermaLink="false">maargapp-ncert-political-theory-ch05</guid>
       <itunes:duration>00:24:25</itunes:duration>
       <itunes:season>2</itunes:season>
+      <podcast:season name="Political Theory">2</podcast:season>
       <itunes:episode>5</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -1051,6 +1133,8 @@ Follow @maargapp on Instagram.</itunes:summary>
       <title>Political Theory • Ch 06: Citizenship</title>
       <description>Chapter 6 of NCERT Class 11 Political Science: Political Theory: Citizenship. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
 
+The whole book in order: https://open.spotify.com/playlist/508EEJMNqr7LLPEY3cSofq
+
 Chapters
 00:00 Citizenship
 01:19 6.1 Introduction
@@ -1063,6 +1147,8 @@ Chapters
 
 Follow @maargapp on Instagram.</description>
       <itunes:summary>Chapter 6 of NCERT Class 11 Political Science: Political Theory: Citizenship. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/508EEJMNqr7LLPEY3cSofq
 
 Chapters
 00:00 Citizenship
@@ -1080,6 +1166,7 @@ Follow @maargapp on Instagram.</itunes:summary>
       <guid isPermaLink="false">maargapp-ncert-political-theory-ch06</guid>
       <itunes:duration>00:33:42</itunes:duration>
       <itunes:season>2</itunes:season>
+      <podcast:season name="Political Theory">2</podcast:season>
       <itunes:episode>6</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -1099,6 +1186,8 @@ Follow @maargapp on Instagram.</itunes:summary>
       <title>Political Theory • Ch 07: Nationalism</title>
       <description>Chapter 7 of NCERT Class 11 Political Science: Political Theory: Nationalism. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
 
+The whole book in order: https://open.spotify.com/playlist/508EEJMNqr7LLPEY3cSofq
+
 Chapters
 00:00 Nationalism
 00:41 7.1 Introducing Nationalism
@@ -1115,6 +1204,8 @@ Chapters
 
 Follow @maargapp on Instagram.</description>
       <itunes:summary>Chapter 7 of NCERT Class 11 Political Science: Political Theory: Nationalism. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/508EEJMNqr7LLPEY3cSofq
 
 Chapters
 00:00 Nationalism
@@ -1136,6 +1227,7 @@ Follow @maargapp on Instagram.</itunes:summary>
       <guid isPermaLink="false">maargapp-ncert-political-theory-ch07</guid>
       <itunes:duration>00:27:48</itunes:duration>
       <itunes:season>2</itunes:season>
+      <podcast:season name="Political Theory">2</podcast:season>
       <itunes:episode>7</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -1159,6 +1251,8 @@ Follow @maargapp on Instagram.</itunes:summary>
       <title>Political Theory • Ch 08: Secularism</title>
       <description>Chapter 8 of NCERT Class 11 Political Science: Political Theory: Secularism. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
 
+The whole book in order: https://open.spotify.com/playlist/508EEJMNqr7LLPEY3cSofq
+
 Chapters
 00:00 Secularism
 01:40 8.1 What Is Secularism?
@@ -1177,6 +1271,8 @@ Chapters
 
 Follow @maargapp on Instagram.</description>
       <itunes:summary>Chapter 8 of NCERT Class 11 Political Science: Political Theory: Secularism. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/508EEJMNqr7LLPEY3cSofq
 
 Chapters
 00:00 Secularism
@@ -1200,6 +1296,7 @@ Follow @maargapp on Instagram.</itunes:summary>
       <guid isPermaLink="false">maargapp-ncert-political-theory-ch08</guid>
       <itunes:duration>00:36:32</itunes:duration>
       <itunes:season>2</itunes:season>
+      <podcast:season name="Political Theory">2</podcast:season>
       <itunes:episode>8</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
@@ -1220,6 +1317,1294 @@ Follow @maargapp on Instagram.</itunes:summary>
         <psc:chapter start="00:34:34.900" title="Impossible Project" />
       </psc:chapters>
       <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-political-theory-ch08.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>Physical Geography • Ch 01: Geography as a Discipline</title>
+      <description>Chapter 1 of NCERT Class 11 Geography: Fundamentals of Physical Geography: Geography as a Discipline. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 Geography as a Discipline
+10:49 Geography as an Integrating Discipline
+14:55 Branches of Geography
+17:06 Branches of Geography (Based on…
+19:14 3. Biogeography
+20:02 Branches of Geography Based on…
+21:59 Physical Geography and Its Importance
+24:39 What is Geography?
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 1 of NCERT Class 11 Geography: Fundamentals of Physical Geography: Geography as a Discipline. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 Geography as a Discipline
+10:49 Geography as an Integrating Discipline
+14:55 Branches of Geography
+17:06 Branches of Geography (Based on…
+19:14 3. Biogeography
+20:02 Branches of Geography Based on…
+21:59 Physical Geography and Its Importance
+24:39 What is Geography?
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 10:00:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-geography-physical-class11/ch01_physical_geography.mp3?v=04bf198b" length="31146721" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-geography-physical-ch01</guid>
+      <itunes:duration>00:25:57</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <podcast:season name="Physical Geography">3</podcast:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Geography as a Discipline" />
+        <psc:chapter start="00:10:49.000" title="Geography as an Integrating Discipline" />
+        <psc:chapter start="00:14:55.600" title="Branches of Geography" />
+        <psc:chapter start="00:17:06.500" title="Branches of Geography (Based on…" />
+        <psc:chapter start="00:19:14.500" title="3. Biogeography" />
+        <psc:chapter start="00:20:02.200" title="Branches of Geography Based on…" />
+        <psc:chapter start="00:21:59.100" title="Physical Geography and Its Importance" />
+        <psc:chapter start="00:24:39.000" title="What is Geography?" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-geography-physical-ch01.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>Physical Geography • Ch 02: The Origin and Evolution of the Earth</title>
+      <description>Chapter 2 of NCERT Class 11 Geography: Fundamentals of Physical Geography: The Origin and Evolution of the Earth. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 The Origin and Evolution of the Earth
+00:46 Early Theories
+01:57 Modern Theories
+04:46 The Star Formation
+07:19 Evolution of the Earth
+08:29 Evolution of Lithosphere
+09:40 Evolution of Atmosphere and Hydrosphere
+12:20 Origin of Life
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 2 of NCERT Class 11 Geography: Fundamentals of Physical Geography: The Origin and Evolution of the Earth. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 The Origin and Evolution of the Earth
+00:46 Early Theories
+01:57 Modern Theories
+04:46 The Star Formation
+07:19 Evolution of the Earth
+08:29 Evolution of Lithosphere
+09:40 Evolution of Atmosphere and Hydrosphere
+12:20 Origin of Life
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 10:10:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-geography-physical-class11/ch02_physical_geography.mp3?v=00f6fc22" length="16374733" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-geography-physical-ch02</guid>
+      <itunes:duration>00:13:38</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <podcast:season name="Physical Geography">3</podcast:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="The Origin and Evolution of the Earth" />
+        <psc:chapter start="00:00:46.600" title="Early Theories" />
+        <psc:chapter start="00:01:57.700" title="Modern Theories" />
+        <psc:chapter start="00:04:46.500" title="The Star Formation" />
+        <psc:chapter start="00:07:19.900" title="Evolution of the Earth" />
+        <psc:chapter start="00:08:29.800" title="Evolution of Lithosphere" />
+        <psc:chapter start="00:09:40.500" title="Evolution of Atmosphere and Hydrosphere" />
+        <psc:chapter start="00:12:20.100" title="Origin of Life" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-geography-physical-ch02.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>Physical Geography • Ch 03: Interior of the Earth</title>
+      <description>Chapter 3 of NCERT Class 11 Geography: Fundamentals of Physical Geography: Interior of the Earth. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 Interior of the Earth
+01:51 Sources of Information about the…
+02:30 Direct Sources
+03:44 Indirect Sources
+06:20 Earthquake
+07:36 Earthquake Waves
+10:03 Propagation of Earthquake Waves
+12:29 Types of Earthquakes
+13:17 Measuring Earthquakes
+13:51 Effects of Earthquake
+14:58 Frequency of Earthquake Occurrences
+15:34 Structure of the Earth
+16:09 The Mantle
+16:52 The Core
+18:26 Volcanoes
+20:46 Mid-ocean Ridge Volcanoes
+22:47 Lapolith, Phacolith and Sills
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 3 of NCERT Class 11 Geography: Fundamentals of Physical Geography: Interior of the Earth. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 Interior of the Earth
+01:51 Sources of Information about the…
+02:30 Direct Sources
+03:44 Indirect Sources
+06:20 Earthquake
+07:36 Earthquake Waves
+10:03 Propagation of Earthquake Waves
+12:29 Types of Earthquakes
+13:17 Measuring Earthquakes
+13:51 Effects of Earthquake
+14:58 Frequency of Earthquake Occurrences
+15:34 Structure of the Earth
+16:09 The Mantle
+16:52 The Core
+18:26 Volcanoes
+20:46 Mid-ocean Ridge Volcanoes
+22:47 Lapolith, Phacolith and Sills
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 10:20:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-geography-physical-class11/ch03_physical_geography.mp3?v=1e7f092f" length="29386077" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-geography-physical-ch03</guid>
+      <itunes:duration>00:24:29</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <podcast:season name="Physical Geography">3</podcast:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Interior of the Earth" />
+        <psc:chapter start="00:01:51.100" title="Sources of Information about the…" />
+        <psc:chapter start="00:02:30.100" title="Direct Sources" />
+        <psc:chapter start="00:03:44.500" title="Indirect Sources" />
+        <psc:chapter start="00:06:20.700" title="Earthquake" />
+        <psc:chapter start="00:07:36.900" title="Earthquake Waves" />
+        <psc:chapter start="00:10:03.800" title="Propagation of Earthquake Waves" />
+        <psc:chapter start="00:12:29.200" title="Types of Earthquakes" />
+        <psc:chapter start="00:13:17.700" title="Measuring Earthquakes" />
+        <psc:chapter start="00:13:51.300" title="Effects of Earthquake" />
+        <psc:chapter start="00:14:58.500" title="Frequency of Earthquake Occurrences" />
+        <psc:chapter start="00:15:34.900" title="Structure of the Earth" />
+        <psc:chapter start="00:16:09.200" title="The Mantle" />
+        <psc:chapter start="00:16:52.000" title="The Core" />
+        <psc:chapter start="00:18:26.500" title="Volcanoes" />
+        <psc:chapter start="00:20:46.200" title="Mid-ocean Ridge Volcanoes" />
+        <psc:chapter start="00:22:47.400" title="Lapolith, Phacolith and Sills" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-geography-physical-ch03.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>Physical Geography • Ch 04: Distribution of Oceans and Continents</title>
+      <description>Chapter 4 of NCERT Class 11 Geography: Fundamentals of Physical Geography: Distribution of Oceans and Continents. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 Distribution of Oceans and Continents
+01:08 Continental Drift
+02:50 Evidence in Support of the…
+05:02 Distribution of Fossils
+05:48 Force for Drifting
+06:36 Post-drift Studies
+08:39 Ocean Floor Configuration
+09:34 Abyssal Plains
+10:24 Distribution of Earthquakes and…
+11:35 Concept of Sea Floor Spreading
+14:19 Plate Tectonics
+18:00 Divergent Boundaries
+18:47 Transform Boundaries
+19:24 Rates of Plate Movement
+19:57 Force for the Plate Movement
+21:11 Movement of the Indian Plate
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 4 of NCERT Class 11 Geography: Fundamentals of Physical Geography: Distribution of Oceans and Continents. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 Distribution of Oceans and Continents
+01:08 Continental Drift
+02:50 Evidence in Support of the…
+05:02 Distribution of Fossils
+05:48 Force for Drifting
+06:36 Post-drift Studies
+08:39 Ocean Floor Configuration
+09:34 Abyssal Plains
+10:24 Distribution of Earthquakes and…
+11:35 Concept of Sea Floor Spreading
+14:19 Plate Tectonics
+18:00 Divergent Boundaries
+18:47 Transform Boundaries
+19:24 Rates of Plate Movement
+19:57 Force for the Plate Movement
+21:11 Movement of the Indian Plate
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 10:30:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-geography-physical-class11/ch04_physical_geography.mp3?v=02a4aa29" length="28895533" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-geography-physical-ch04</guid>
+      <itunes:duration>00:24:04</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <podcast:season name="Physical Geography">3</podcast:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Distribution of Oceans and Continents" />
+        <psc:chapter start="00:01:08.900" title="Continental Drift" />
+        <psc:chapter start="00:02:50.500" title="Evidence in Support of the…" />
+        <psc:chapter start="00:05:02.100" title="Distribution of Fossils" />
+        <psc:chapter start="00:05:48.900" title="Force for Drifting" />
+        <psc:chapter start="00:06:36.100" title="Post-drift Studies" />
+        <psc:chapter start="00:08:39.600" title="Ocean Floor Configuration" />
+        <psc:chapter start="00:09:34.800" title="Abyssal Plains" />
+        <psc:chapter start="00:10:24.000" title="Distribution of Earthquakes and…" />
+        <psc:chapter start="00:11:35.000" title="Concept of Sea Floor Spreading" />
+        <psc:chapter start="00:14:19.800" title="Plate Tectonics" />
+        <psc:chapter start="00:18:00.100" title="Divergent Boundaries" />
+        <psc:chapter start="00:18:47.100" title="Transform Boundaries" />
+        <psc:chapter start="00:19:24.800" title="Rates of Plate Movement" />
+        <psc:chapter start="00:19:57.300" title="Force for the Plate Movement" />
+        <psc:chapter start="00:21:11.800" title="Movement of the Indian Plate" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-geography-physical-ch04.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>Physical Geography • Ch 05: Geomorphic Processes</title>
+      <description>Chapter 5 of NCERT Class 11 Geography: Fundamentals of Physical Geography: Geomorphic Processes. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 Geomorphic Processes
+03:33 Geomorphic Processes
+06:03 Endogenic Processes
+08:20 Exogenic Processes
+13:14 Weathering
+15:20 Physical Weathering Processes
+17:46 Significance of Weathering
+19:07 Mass Movements
+21:50 Landslides
+24:37 Erosion and Deposition
+27:40 Soil Formation
+29:50 Parent Material
+33:24 Biological Activity
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 5 of NCERT Class 11 Geography: Fundamentals of Physical Geography: Geomorphic Processes. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 Geomorphic Processes
+03:33 Geomorphic Processes
+06:03 Endogenic Processes
+08:20 Exogenic Processes
+13:14 Weathering
+15:20 Physical Weathering Processes
+17:46 Significance of Weathering
+19:07 Mass Movements
+21:50 Landslides
+24:37 Erosion and Deposition
+27:40 Soil Formation
+29:50 Parent Material
+33:24 Biological Activity
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 10:40:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-geography-physical-class11/ch05_physical_geography.mp3?v=cfdea8f9" length="43488956" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-geography-physical-ch05</guid>
+      <itunes:duration>00:36:14</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <podcast:season name="Physical Geography">3</podcast:season>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Geomorphic Processes" />
+        <psc:chapter start="00:03:33.400" title="Geomorphic Processes" />
+        <psc:chapter start="00:06:03.300" title="Endogenic Processes" />
+        <psc:chapter start="00:08:20.200" title="Exogenic Processes" />
+        <psc:chapter start="00:13:14.300" title="Weathering" />
+        <psc:chapter start="00:15:20.500" title="Physical Weathering Processes" />
+        <psc:chapter start="00:17:46.000" title="Significance of Weathering" />
+        <psc:chapter start="00:19:07.500" title="Mass Movements" />
+        <psc:chapter start="00:21:50.200" title="Landslides" />
+        <psc:chapter start="00:24:37.200" title="Erosion and Deposition" />
+        <psc:chapter start="00:27:40.800" title="Soil Formation" />
+        <psc:chapter start="00:29:50.100" title="Parent Material" />
+        <psc:chapter start="00:33:24.600" title="Biological Activity" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-geography-physical-ch05.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>Physical Geography • Ch 06: Landforms and their Evolution</title>
+      <description>Chapter 6 of NCERT Class 11 Geography: Fundamentals of Physical Geography: Landforms and their Evolution. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 Landforms and their Evolution
+02:16 Running Water
+05:06 Youth
+07:25 Potholes and Plunge Pools
+09:39 Alluvial Fans
+13:15 Meanders
+14:54 Groundwater
+18:39 Caves
+19:30 Depositional Landforms
+20:39 Glaciers
+22:43 Cirque
+24:58 Depositional Landforms
+27:31 Outwash Plains
+28:41 Waves and Currents
+32:08 Low Sedimentary Coasts
+35:02 Beaches and Dunes
+37:30 Winds
+39:35 Pediments and Pediplains
+42:04 Mushroom, Table and Pedestal Rocks
+42:38 Depositional Landforms
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 6 of NCERT Class 11 Geography: Fundamentals of Physical Geography: Landforms and their Evolution. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 Landforms and their Evolution
+02:16 Running Water
+05:06 Youth
+07:25 Potholes and Plunge Pools
+09:39 Alluvial Fans
+13:15 Meanders
+14:54 Groundwater
+18:39 Caves
+19:30 Depositional Landforms
+20:39 Glaciers
+22:43 Cirque
+24:58 Depositional Landforms
+27:31 Outwash Plains
+28:41 Waves and Currents
+32:08 Low Sedimentary Coasts
+35:02 Beaches and Dunes
+37:30 Winds
+39:35 Pediments and Pediplains
+42:04 Mushroom, Table and Pedestal Rocks
+42:38 Depositional Landforms
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 10:50:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-geography-physical-class11/ch06_physical_geography.mp3?v=05e96a9a" length="54388805" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-geography-physical-ch06</guid>
+      <itunes:duration>00:45:19</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <podcast:season name="Physical Geography">3</podcast:season>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Landforms and their Evolution" />
+        <psc:chapter start="00:02:16.600" title="Running Water" />
+        <psc:chapter start="00:05:06.100" title="Youth" />
+        <psc:chapter start="00:07:25.300" title="Potholes and Plunge Pools" />
+        <psc:chapter start="00:09:39.600" title="Alluvial Fans" />
+        <psc:chapter start="00:13:15.900" title="Meanders" />
+        <psc:chapter start="00:14:54.700" title="Groundwater" />
+        <psc:chapter start="00:18:39.400" title="Caves" />
+        <psc:chapter start="00:19:30.100" title="Depositional Landforms" />
+        <psc:chapter start="00:20:39.900" title="Glaciers" />
+        <psc:chapter start="00:22:43.700" title="Cirque" />
+        <psc:chapter start="00:24:58.200" title="Depositional Landforms" />
+        <psc:chapter start="00:27:31.300" title="Outwash Plains" />
+        <psc:chapter start="00:28:41.600" title="Waves and Currents" />
+        <psc:chapter start="00:32:08.800" title="Low Sedimentary Coasts" />
+        <psc:chapter start="00:35:02.600" title="Beaches and Dunes" />
+        <psc:chapter start="00:37:30.700" title="Winds" />
+        <psc:chapter start="00:39:35.100" title="Pediments and Pediplains" />
+        <psc:chapter start="00:42:04.600" title="Mushroom, Table and Pedestal Rocks" />
+        <psc:chapter start="00:42:38.600" title="Depositional Landforms" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-geography-physical-ch06.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>Physical Geography • Ch 07: Composition and Structure of Atmosphere</title>
+      <description>Chapter 7 of NCERT Class 11 Geography: Fundamentals of Physical Geography: Composition and Structure of Atmosphere. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 Composition and Structure of Atmosphere
+01:12 Composition of the Atmosphere
+03:16 Dust Particles
+04:01 Structure of the Atmosphere
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 7 of NCERT Class 11 Geography: Fundamentals of Physical Geography: Composition and Structure of Atmosphere. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 Composition and Structure of Atmosphere
+01:12 Composition of the Atmosphere
+03:16 Dust Particles
+04:01 Structure of the Atmosphere
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 11:00:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-geography-physical-class11/ch07_physical_geography.mp3?v=4f181cb6" length="9300975" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-geography-physical-ch07</guid>
+      <itunes:duration>00:07:45</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <podcast:season name="Physical Geography">3</podcast:season>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Composition and Structure of Atmosphere" />
+        <psc:chapter start="00:01:12.300" title="Composition of the Atmosphere" />
+        <psc:chapter start="00:03:16.600" title="Dust Particles" />
+        <psc:chapter start="00:04:01.400" title="Structure of the Atmosphere" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-geography-physical-ch07.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>Physical Geography • Ch 08: Solar Radiation, Heat Balance and Temperature</title>
+      <description>Chapter 8 of NCERT Class 11 Geography: Fundamentals of Physical Geography: Solar Radiation, Heat Balance and Temperature. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 Solar Radiation, Heat Balance and…
+01:14 Solar Radiation
+04:15 The Passage of Solar Radiation…
+05:38 Heating and Cooling of Atmosphere
+08:06 Heat Budget of the Planet Earth
+10:18 Variation in the Net Heat Budget at…
+11:10 Temperature
+13:38 Distribution of Temperature
+17:03 Inversion of Temperature
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 8 of NCERT Class 11 Geography: Fundamentals of Physical Geography: Solar Radiation, Heat Balance and Temperature. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 Solar Radiation, Heat Balance and…
+01:14 Solar Radiation
+04:15 The Passage of Solar Radiation…
+05:38 Heating and Cooling of Atmosphere
+08:06 Heat Budget of the Planet Earth
+10:18 Variation in the Net Heat Budget at…
+11:10 Temperature
+13:38 Distribution of Temperature
+17:03 Inversion of Temperature
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 11:10:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-geography-physical-class11/ch08_physical_geography.mp3?v=1ba5fac6" length="22993461" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-geography-physical-ch08</guid>
+      <itunes:duration>00:19:09</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <podcast:season name="Physical Geography">3</podcast:season>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Solar Radiation, Heat Balance and…" />
+        <psc:chapter start="00:01:14.700" title="Solar Radiation" />
+        <psc:chapter start="00:04:15.700" title="The Passage of Solar Radiation…" />
+        <psc:chapter start="00:05:38.400" title="Heating and Cooling of Atmosphere" />
+        <psc:chapter start="00:08:06.300" title="Heat Budget of the Planet Earth" />
+        <psc:chapter start="00:10:18.200" title="Variation in the Net Heat Budget at…" />
+        <psc:chapter start="00:11:10.800" title="Temperature" />
+        <psc:chapter start="00:13:38.900" title="Distribution of Temperature" />
+        <psc:chapter start="00:17:03.700" title="Inversion of Temperature" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-geography-physical-ch08.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>Physical Geography • Ch 09: Atmospheric Circulation and Weather Systems</title>
+      <description>Chapter 9 of NCERT Class 11 Geography: Fundamentals of Physical Geography: Atmospheric Circulation and Weather Systems. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 Atmospheric Circulation and Weather…
+01:16 Atmospheric Pressure
+02:45 Table 9.1 : Standard Pressure and…
+05:33 Forces Affecting the Velocity and…
+08:09 Pressure and Wind
+09:02 Table 9.2 : Pattern of Wind Direction…
+10:18 General circulation of the atmosphere
+13:08 General Atmospheric Circulation and…
+15:43 Mountain and Valley Winds
+16:35 Air Masses
+17:54 Fronts
+21:08 Tropical Cyclones
+24:11 Thunderstorms and Tornadoes
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 9 of NCERT Class 11 Geography: Fundamentals of Physical Geography: Atmospheric Circulation and Weather Systems. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 Atmospheric Circulation and Weather…
+01:16 Atmospheric Pressure
+02:45 Table 9.1 : Standard Pressure and…
+05:33 Forces Affecting the Velocity and…
+08:09 Pressure and Wind
+09:02 Table 9.2 : Pattern of Wind Direction…
+10:18 General circulation of the atmosphere
+13:08 General Atmospheric Circulation and…
+15:43 Mountain and Valley Winds
+16:35 Air Masses
+17:54 Fronts
+21:08 Tropical Cyclones
+24:11 Thunderstorms and Tornadoes
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 11:20:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-geography-physical-class11/ch09_physical_geography.mp3?v=b3ca4bf7" length="31185619" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-geography-physical-ch09</guid>
+      <itunes:duration>00:25:59</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <podcast:season name="Physical Geography">3</podcast:season>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Atmospheric Circulation and Weather…" />
+        <psc:chapter start="00:01:16.000" title="Atmospheric Pressure" />
+        <psc:chapter start="00:02:45.000" title="Table 9.1 : Standard Pressure and…" />
+        <psc:chapter start="00:05:33.700" title="Forces Affecting the Velocity and…" />
+        <psc:chapter start="00:08:09.000" title="Pressure and Wind" />
+        <psc:chapter start="00:09:02.000" title="Table 9.2 : Pattern of Wind Direction…" />
+        <psc:chapter start="00:10:18.500" title="General circulation of the atmosphere" />
+        <psc:chapter start="00:13:08.600" title="General Atmospheric Circulation and…" />
+        <psc:chapter start="00:15:43.700" title="Mountain and Valley Winds" />
+        <psc:chapter start="00:16:35.800" title="Air Masses" />
+        <psc:chapter start="00:17:54.300" title="Fronts" />
+        <psc:chapter start="00:21:08.100" title="Tropical Cyclones" />
+        <psc:chapter start="00:24:11.600" title="Thunderstorms and Tornadoes" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-geography-physical-ch09.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>Physical Geography • Ch 10: Water in the Atmosphere</title>
+      <description>Chapter 10 of NCERT Class 11 Geography: Fundamentals of Physical Geography: Water in the Atmosphere. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 Water in the Atmosphere
+02:03 Evaporation and Condensation
+04:35 Dew
+06:51 Clouds
+08:45 Precipitation
+11:18 Orographic Rain
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 10 of NCERT Class 11 Geography: Fundamentals of Physical Geography: Water in the Atmosphere. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 Water in the Atmosphere
+02:03 Evaporation and Condensation
+04:35 Dew
+06:51 Clouds
+08:45 Precipitation
+11:18 Orographic Rain
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 11:30:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-geography-physical-class11/ch10_physical_geography.mp3?v=432be01d" length="17962561" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-geography-physical-ch10</guid>
+      <itunes:duration>00:14:58</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <podcast:season name="Physical Geography">3</podcast:season>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Water in the Atmosphere" />
+        <psc:chapter start="00:02:03.300" title="Evaporation and Condensation" />
+        <psc:chapter start="00:04:35.200" title="Dew" />
+        <psc:chapter start="00:06:51.600" title="Clouds" />
+        <psc:chapter start="00:08:45.500" title="Precipitation" />
+        <psc:chapter start="00:11:18.600" title="Orographic Rain" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-geography-physical-ch10.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>Physical Geography • Ch 11: World Climate and Climate Change</title>
+      <description>Chapter 11 of NCERT Class 11 Geography: Fundamentals of Physical Geography: World Climate and Climate Change. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 World Climate and Climate Change
+00:42 Koeppen's Scheme of Classification of…
+02:36 Table 11.1 : Climatic Groups…
+03:21 Table 11.2 : Climatic Types According…
+05:51 Tropical Monsoon Climate (Am)
+08:32 Subtropical Steppe (BSh) and…
+11:17 Humid Subtropical (Cfa) Climate
+13:27 Cold Climate with Humid Winters (Df)
+15:33 Climate Change
+18:42 Causes of Climate Change
+21:43 Greenhouse Gases(GHGs)
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 11 of NCERT Class 11 Geography: Fundamentals of Physical Geography: World Climate and Climate Change. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 World Climate and Climate Change
+00:42 Koeppen's Scheme of Classification of…
+02:36 Table 11.1 : Climatic Groups…
+03:21 Table 11.2 : Climatic Types According…
+05:51 Tropical Monsoon Climate (Am)
+08:32 Subtropical Steppe (BSh) and…
+11:17 Humid Subtropical (Cfa) Climate
+13:27 Cold Climate with Humid Winters (Df)
+15:33 Climate Change
+18:42 Causes of Climate Change
+21:43 Greenhouse Gases(GHGs)
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 11:40:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-geography-physical-class11/ch11_physical_geography.mp3?v=6fa2141e" length="32646730" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-geography-physical-ch11</guid>
+      <itunes:duration>00:27:12</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <podcast:season name="Physical Geography">3</podcast:season>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="World Climate and Climate Change" />
+        <psc:chapter start="00:00:42.300" title="Koeppen's Scheme of Classification of…" />
+        <psc:chapter start="00:02:36.600" title="Table 11.1 : Climatic Groups…" />
+        <psc:chapter start="00:03:21.200" title="Table 11.2 : Climatic Types According…" />
+        <psc:chapter start="00:05:51.900" title="Tropical Monsoon Climate (Am)" />
+        <psc:chapter start="00:08:32.400" title="Subtropical Steppe (BSh) and…" />
+        <psc:chapter start="00:11:17.500" title="Humid Subtropical (Cfa) Climate" />
+        <psc:chapter start="00:13:27.500" title="Cold Climate with Humid Winters (Df)" />
+        <psc:chapter start="00:15:33.500" title="Climate Change" />
+        <psc:chapter start="00:18:42.000" title="Causes of Climate Change" />
+        <psc:chapter start="00:21:43.300" title="Greenhouse Gases(GHGs)" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-geography-physical-ch11.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>Physical Geography • Ch 12: Water (Oceans)</title>
+      <description>Chapter 12 of NCERT Class 11 Geography: Fundamentals of Physical Geography: Water (Oceans). Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 Water (Oceans)
+00:40 Hydrological Cycle
+03:04 Relief of the Ocean Floor
+06:00 Continental Slope
+08:04 Seamount
+09:18 Temperature of Ocean Waters
+14:56 Salinity of Ocean Waters
+16:18 Highest salinity in water bodies
+18:54 Vertical Distribution of Salinity
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 12 of NCERT Class 11 Geography: Fundamentals of Physical Geography: Water (Oceans). Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 Water (Oceans)
+00:40 Hydrological Cycle
+03:04 Relief of the Ocean Floor
+06:00 Continental Slope
+08:04 Seamount
+09:18 Temperature of Ocean Waters
+14:56 Salinity of Ocean Waters
+16:18 Highest salinity in water bodies
+18:54 Vertical Distribution of Salinity
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 11:50:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-geography-physical-class11/ch12_physical_geography.mp3?v=0b345435" length="24263032" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-geography-physical-ch12</guid>
+      <itunes:duration>00:20:13</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <podcast:season name="Physical Geography">3</podcast:season>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Water (Oceans)" />
+        <psc:chapter start="00:00:40.000" title="Hydrological Cycle" />
+        <psc:chapter start="00:03:04.900" title="Relief of the Ocean Floor" />
+        <psc:chapter start="00:06:00.200" title="Continental Slope" />
+        <psc:chapter start="00:08:04.200" title="Seamount" />
+        <psc:chapter start="00:09:18.000" title="Temperature of Ocean Waters" />
+        <psc:chapter start="00:14:56.100" title="Salinity of Ocean Waters" />
+        <psc:chapter start="00:16:18.200" title="Highest salinity in water bodies" />
+        <psc:chapter start="00:18:54.300" title="Vertical Distribution of Salinity" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-geography-physical-ch12.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>Physical Geography • Ch 13: Movements of Ocean Water</title>
+      <description>Chapter 13 of NCERT Class 11 Geography: Fundamentals of Physical Geography: Movements of Ocean Water. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 Movements of Ocean Water
+01:12 Waves
+03:17 Characteristics of Waves
+04:03 Tides
+06:32 Tides of Bay of Fundy, Canada
+10:19 Importance of Tides
+11:10 Ocean Currents
+13:51 Types of Ocean Currents
+16:41 Effects of Ocean Currents
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 13 of NCERT Class 11 Geography: Fundamentals of Physical Geography: Movements of Ocean Water. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 Movements of Ocean Water
+01:12 Waves
+03:17 Characteristics of Waves
+04:03 Tides
+06:32 Tides of Bay of Fundy, Canada
+10:19 Importance of Tides
+11:10 Ocean Currents
+13:51 Types of Ocean Currents
+16:41 Effects of Ocean Currents
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-geography-physical-class11/ch13_physical_geography.mp3?v=5ef2ca0e" length="21833282" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-geography-physical-ch13</guid>
+      <itunes:duration>00:18:11</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <podcast:season name="Physical Geography">3</podcast:season>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Movements of Ocean Water" />
+        <psc:chapter start="00:01:12.900" title="Waves" />
+        <psc:chapter start="00:03:17.600" title="Characteristics of Waves" />
+        <psc:chapter start="00:04:03.700" title="Tides" />
+        <psc:chapter start="00:06:32.600" title="Tides of Bay of Fundy, Canada" />
+        <psc:chapter start="00:10:19.200" title="Importance of Tides" />
+        <psc:chapter start="00:11:10.300" title="Ocean Currents" />
+        <psc:chapter start="00:13:51.200" title="Types of Ocean Currents" />
+        <psc:chapter start="00:16:41.600" title="Effects of Ocean Currents" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-geography-physical-ch13.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>Physical Geography • Ch 14: Biodiversity and Conservation</title>
+      <description>Chapter 14 of NCERT Class 11 Geography: Fundamentals of Physical Geography: Biodiversity and Conservation. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 Biodiversity and Conservation
+02:53 Genetic Diversity
+03:37 Species Diversity
+04:30 Importance of Biodiversity
+07:01 Scientific Role of Biodiversity
+07:55 Loss of Biodiversity
+09:55 Endangered Species
+10:35 Conservation of Biodiversity
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 14 of NCERT Class 11 Geography: Fundamentals of Physical Geography: Biodiversity and Conservation. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/3Ape3luYCaDGOU9q9Qbb7H
+
+Chapters
+00:00 Biodiversity and Conservation
+02:53 Genetic Diversity
+03:37 Species Diversity
+04:30 Importance of Biodiversity
+07:01 Scientific Role of Biodiversity
+07:55 Loss of Biodiversity
+09:55 Endangered Species
+10:35 Conservation of Biodiversity
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 12:10:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-geography-physical-class11/ch14_physical_geography.mp3?v=fbb1c273" length="17675047" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-geography-physical-ch14</guid>
+      <itunes:duration>00:14:43</itunes:duration>
+      <itunes:season>3</itunes:season>
+      <podcast:season name="Physical Geography">3</podcast:season>
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Biodiversity and Conservation" />
+        <psc:chapter start="00:02:53.900" title="Genetic Diversity" />
+        <psc:chapter start="00:03:37.000" title="Species Diversity" />
+        <psc:chapter start="00:04:30.700" title="Importance of Biodiversity" />
+        <psc:chapter start="00:07:01.100" title="Scientific Role of Biodiversity" />
+        <psc:chapter start="00:07:55.800" title="Loss of Biodiversity" />
+        <psc:chapter start="00:09:55.800" title="Endangered Species" />
+        <psc:chapter start="00:10:35.400" title="Conservation of Biodiversity" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-geography-physical-ch14.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>India Physical Environment • Ch 01: India: Location</title>
+      <description>Chapter 1 of NCERT Class 11 Geography: India Physical Environment: India: Location. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/5DDgt5d9HLpt8CM6GcvF8y
+
+Chapters
+00:00 India: Location
+04:15 Size
+06:13 Do you Remember?
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 1 of NCERT Class 11 Geography: India Physical Environment: India: Location. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/5DDgt5d9HLpt8CM6GcvF8y
+
+Chapters
+00:00 India: Location
+04:15 Size
+06:13 Do you Remember?
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 13:00:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-geography-india-class11/ch01_india_physical.mp3?v=7b886ccd" length="9432470" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-geography-india-ch01</guid>
+      <itunes:duration>00:07:51</itunes:duration>
+      <itunes:season>4</itunes:season>
+      <podcast:season name="India Physical Environment">4</podcast:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="India: Location" />
+        <psc:chapter start="00:04:15.000" title="Size" />
+        <psc:chapter start="00:06:13.400" title="Do you Remember?" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-geography-india-ch01.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>India Physical Environment • Ch 02: Structure and Physiography</title>
+      <description>Chapter 2 of NCERT Class 11 Geography: India Physical Environment: Structure and Physiography. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/5DDgt5d9HLpt8CM6GcvF8y
+
+Chapters
+00:00 Structure and Physiography
+02:12 The Peninsular Block
+04:26 The Himalayas and Other Peninsular…
+05:06 Indo-ganga-brahmaputra Plain
+06:14 Physiography
+07:07 The North and Northeastern Mountains
+08:41 The Northern Plains
+11:30 The Peninsular Plateau
+14:00 The Deccan Plateau
+15:24 The Central Highlands
+16:56 The Northeastern Plateau
+18:12 The Indian Desert
+20:06 The Coastal Plains
+22:45 The Islands
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 2 of NCERT Class 11 Geography: India Physical Environment: Structure and Physiography. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/5DDgt5d9HLpt8CM6GcvF8y
+
+Chapters
+00:00 Structure and Physiography
+02:12 The Peninsular Block
+04:26 The Himalayas and Other Peninsular…
+05:06 Indo-ganga-brahmaputra Plain
+06:14 Physiography
+07:07 The North and Northeastern Mountains
+08:41 The Northern Plains
+11:30 The Peninsular Plateau
+14:00 The Deccan Plateau
+15:24 The Central Highlands
+16:56 The Northeastern Plateau
+18:12 The Indian Desert
+20:06 The Coastal Plains
+22:45 The Islands
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 13:10:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-geography-india-class11/ch02_india_physical.mp3?v=c08afded" length="30692638" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-geography-india-ch02</guid>
+      <itunes:duration>00:25:34</itunes:duration>
+      <itunes:season>4</itunes:season>
+      <podcast:season name="India Physical Environment">4</podcast:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Structure and Physiography" />
+        <psc:chapter start="00:02:12.600" title="The Peninsular Block" />
+        <psc:chapter start="00:04:26.000" title="The Himalayas and Other Peninsular…" />
+        <psc:chapter start="00:05:06.200" title="Indo-ganga-brahmaputra Plain" />
+        <psc:chapter start="00:06:14.200" title="Physiography" />
+        <psc:chapter start="00:07:07.300" title="The North and Northeastern Mountains" />
+        <psc:chapter start="00:08:41.400" title="The Northern Plains" />
+        <psc:chapter start="00:11:30.800" title="The Peninsular Plateau" />
+        <psc:chapter start="00:14:00.000" title="The Deccan Plateau" />
+        <psc:chapter start="00:15:24.300" title="The Central Highlands" />
+        <psc:chapter start="00:16:56.900" title="The Northeastern Plateau" />
+        <psc:chapter start="00:18:12.700" title="The Indian Desert" />
+        <psc:chapter start="00:20:06.800" title="The Coastal Plains" />
+        <psc:chapter start="00:22:45.500" title="The Islands" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-geography-india-ch02.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>India Physical Environment • Ch 03: Drainage System</title>
+      <description>Chapter 3 of NCERT Class 11 Geography: India Physical Environment: Drainage System. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/5DDgt5d9HLpt8CM6GcvF8y
+
+Chapters
+00:00 Drainage System
+02:08 Important Drainage Patterns
+06:12 Drainage Systems of India
+08:07 Evolution of the Himalayan Drainage
+09:42 The River Systems of the Himalayan…
+14:05 The Ganga System
+16:11 Do you Know?
+20:08 The Brahmaputra System
+22:09 The Peninsular Drainage System
+23:13 The Evolution of Peninsular Drainage…
+24:16 River Systems of the Peninsular…
+29:04 Extent of Usability of River Water
+30:07 Teachers may explain the following…
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 3 of NCERT Class 11 Geography: India Physical Environment: Drainage System. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/5DDgt5d9HLpt8CM6GcvF8y
+
+Chapters
+00:00 Drainage System
+02:08 Important Drainage Patterns
+06:12 Drainage Systems of India
+08:07 Evolution of the Himalayan Drainage
+09:42 The River Systems of the Himalayan…
+14:05 The Ganga System
+16:11 Do you Know?
+20:08 The Brahmaputra System
+22:09 The Peninsular Drainage System
+23:13 The Evolution of Peninsular Drainage…
+24:16 River Systems of the Peninsular…
+29:04 Extent of Usability of River Water
+30:07 Teachers may explain the following…
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 13:20:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-geography-india-class11/ch03_india_physical.mp3?v=ac2237c4" length="38822867" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-geography-india-ch03</guid>
+      <itunes:duration>00:32:21</itunes:duration>
+      <itunes:season>4</itunes:season>
+      <podcast:season name="India Physical Environment">4</podcast:season>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Drainage System" />
+        <psc:chapter start="00:02:08.900" title="Important Drainage Patterns" />
+        <psc:chapter start="00:06:12.100" title="Drainage Systems of India" />
+        <psc:chapter start="00:08:07.700" title="Evolution of the Himalayan Drainage" />
+        <psc:chapter start="00:09:42.800" title="The River Systems of the Himalayan…" />
+        <psc:chapter start="00:14:05.900" title="The Ganga System" />
+        <psc:chapter start="00:16:11.100" title="Do you Know?" />
+        <psc:chapter start="00:20:08.700" title="The Brahmaputra System" />
+        <psc:chapter start="00:22:09.400" title="The Peninsular Drainage System" />
+        <psc:chapter start="00:23:13.600" title="The Evolution of Peninsular Drainage…" />
+        <psc:chapter start="00:24:16.700" title="River Systems of the Peninsular…" />
+        <psc:chapter start="00:29:04.100" title="Extent of Usability of River Water" />
+        <psc:chapter start="00:30:07.200" title="Teachers may explain the following…" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-geography-india-ch03.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>India Physical Environment • Ch 04: Climate</title>
+      <description>Chapter 4 of NCERT Class 11 Geography: India Physical Environment: Climate. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/5DDgt5d9HLpt8CM6GcvF8y
+
+Chapters
+00:00 Climate
+01:23 Unity and Diversity in the Monsoon…
+05:11 Factors Determining the Climate of…
+08:23 Inter Tropical Convergence Zone (ITCZ)
+09:24 The Nature of Indian Monsoon
+10:10 Onset of the Monsoon
+12:10 Break in the Monsoon
+12:49 The Rhythm of Seasons
+15:39 Understanding the Monsoon
+20:31 The Hot Weather Season
+24:04 Some Famous Local Storms of Hot…
+25:01 The Southwest Monsoon Season
+26:47 Monsoon Winds of the Arabian Sea
+28:35 Monsoon Winds of the Bay of Bengal
+29:55 Season of Retreating Monsoon
+32:06 Traditional Indian Seasons
+33:32 Distribution of Rainfall
+35:08 Monsoons and the Economic Life in India
+36:27 Global Warming
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 4 of NCERT Class 11 Geography: India Physical Environment: Climate. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/5DDgt5d9HLpt8CM6GcvF8y
+
+Chapters
+00:00 Climate
+01:23 Unity and Diversity in the Monsoon…
+05:11 Factors Determining the Climate of…
+08:23 Inter Tropical Convergence Zone (ITCZ)
+09:24 The Nature of Indian Monsoon
+10:10 Onset of the Monsoon
+12:10 Break in the Monsoon
+12:49 The Rhythm of Seasons
+15:39 Understanding the Monsoon
+20:31 The Hot Weather Season
+24:04 Some Famous Local Storms of Hot…
+25:01 The Southwest Monsoon Season
+26:47 Monsoon Winds of the Arabian Sea
+28:35 Monsoon Winds of the Bay of Bengal
+29:55 Season of Retreating Monsoon
+32:06 Traditional Indian Seasons
+33:32 Distribution of Rainfall
+35:08 Monsoons and the Economic Life in India
+36:27 Global Warming
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 13:30:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-geography-india-class11/ch04_india_physical.mp3?v=64470139" length="47334699" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-geography-india-ch04</guid>
+      <itunes:duration>00:39:26</itunes:duration>
+      <itunes:season>4</itunes:season>
+      <podcast:season name="India Physical Environment">4</podcast:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Climate" />
+        <psc:chapter start="00:01:23.600" title="Unity and Diversity in the Monsoon…" />
+        <psc:chapter start="00:05:11.500" title="Factors Determining the Climate of…" />
+        <psc:chapter start="00:08:23.600" title="Inter Tropical Convergence Zone (ITCZ)" />
+        <psc:chapter start="00:09:24.700" title="The Nature of Indian Monsoon" />
+        <psc:chapter start="00:10:10.500" title="Onset of the Monsoon" />
+        <psc:chapter start="00:12:10.400" title="Break in the Monsoon" />
+        <psc:chapter start="00:12:49.200" title="The Rhythm of Seasons" />
+        <psc:chapter start="00:15:39.300" title="Understanding the Monsoon" />
+        <psc:chapter start="00:20:31.900" title="The Hot Weather Season" />
+        <psc:chapter start="00:24:04.300" title="Some Famous Local Storms of Hot…" />
+        <psc:chapter start="00:25:01.800" title="The Southwest Monsoon Season" />
+        <psc:chapter start="00:26:47.900" title="Monsoon Winds of the Arabian Sea" />
+        <psc:chapter start="00:28:35.200" title="Monsoon Winds of the Bay of Bengal" />
+        <psc:chapter start="00:29:55.600" title="Season of Retreating Monsoon" />
+        <psc:chapter start="00:32:06.100" title="Traditional Indian Seasons" />
+        <psc:chapter start="00:33:32.800" title="Distribution of Rainfall" />
+        <psc:chapter start="00:35:08.800" title="Monsoons and the Economic Life in India" />
+        <psc:chapter start="00:36:27.300" title="Global Warming" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-geography-india-ch04.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>India Physical Environment • Ch 05: Natural Vegetation</title>
+      <description>Chapter 5 of NCERT Class 11 Geography: India Physical Environment: Natural Vegetation. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/5DDgt5d9HLpt8CM6GcvF8y
+
+Chapters
+00:00 Natural Vegetation
+01:33 Types of Forests
+03:38 Tropical Deciduous Forests
+05:30 Tropical Thorn Forests
+06:10 Montane Forests
+09:09 Littoral and Swamp Forests
+11:30 Forest Conservation
+13:14 Forests and Life
+14:17 Social Forestry
+15:52 Farm Forestry
+16:24 Wildlife
+18:10 Wildlife Conservation in India
+19:49 Table 5.1 : List of Biosphere Reserves
+24:21 Biosphere Reserves
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 5 of NCERT Class 11 Geography: India Physical Environment: Natural Vegetation. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/5DDgt5d9HLpt8CM6GcvF8y
+
+Chapters
+00:00 Natural Vegetation
+01:33 Types of Forests
+03:38 Tropical Deciduous Forests
+05:30 Tropical Thorn Forests
+06:10 Montane Forests
+09:09 Littoral and Swamp Forests
+11:30 Forest Conservation
+13:14 Forests and Life
+14:17 Social Forestry
+15:52 Farm Forestry
+16:24 Wildlife
+18:10 Wildlife Conservation in India
+19:49 Table 5.1 : List of Biosphere Reserves
+24:21 Biosphere Reserves
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 13:40:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-geography-india-class11/ch05_india_physical.mp3?v=aa925784" length="30267830" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-geography-india-ch05</guid>
+      <itunes:duration>00:25:13</itunes:duration>
+      <itunes:season>4</itunes:season>
+      <podcast:season name="India Physical Environment">4</podcast:season>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Natural Vegetation" />
+        <psc:chapter start="00:01:33.200" title="Types of Forests" />
+        <psc:chapter start="00:03:38.000" title="Tropical Deciduous Forests" />
+        <psc:chapter start="00:05:30.600" title="Tropical Thorn Forests" />
+        <psc:chapter start="00:06:10.300" title="Montane Forests" />
+        <psc:chapter start="00:09:09.100" title="Littoral and Swamp Forests" />
+        <psc:chapter start="00:11:30.000" title="Forest Conservation" />
+        <psc:chapter start="00:13:14.900" title="Forests and Life" />
+        <psc:chapter start="00:14:17.700" title="Social Forestry" />
+        <psc:chapter start="00:15:52.800" title="Farm Forestry" />
+        <psc:chapter start="00:16:24.600" title="Wildlife" />
+        <psc:chapter start="00:18:10.500" title="Wildlife Conservation in India" />
+        <psc:chapter start="00:19:49.400" title="Table 5.1 : List of Biosphere Reserves" />
+        <psc:chapter start="00:24:21.200" title="Biosphere Reserves" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-geography-india-ch05.json" type="application/json+chapters" />
+    </item>
+    <item>
+      <title>India Physical Environment • Ch 06: Natural Hazards and Disasters</title>
+      <description>Chapter 6 of NCERT Class 11 Geography: India Physical Environment: Natural Hazards and Disasters. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/5DDgt5d9HLpt8CM6GcvF8y
+
+Chapters
+00:00 Natural Hazards and Disasters
+02:22 What is a Disaster?
+08:53 Classification of Natural Disasters
+09:52 Natural Disasters and Hazards in India
+10:44 Earthquakes
+13:08 Yokohama Strategy and International…
+17:57 Socio-environmental Consequences of…
+19:56 Earthquake Hazard Mitigation
+21:25 Tsunami
+24:44 Tropical Cyclone
+27:02 Consequences of Tropical Cyclones
+28:10 Floods
+31:06 Consequence and Control of Floods
+33:17 Droughts
+37:36 Consequences of Drought
+39:39 Landslides
+40:56 Landslide Vulnerability Zones
+42:53 Consequences of Landslides
+43:25 Mitigation
+44:11 Disaster Management
+45:06 Disaster Management Bill, 2005
+45:39 Conclusion
+
+Follow @maargapp on Instagram.</description>
+      <itunes:summary>Chapter 6 of NCERT Class 11 Geography: India Physical Environment: Natural Hazards and Disasters. Read word for word from the textbook, for UPSC Civil Services (IAS, IPS, IFS) aspirants. Produced by Maargapp.
+
+The whole book in order: https://open.spotify.com/playlist/5DDgt5d9HLpt8CM6GcvF8y
+
+Chapters
+00:00 Natural Hazards and Disasters
+02:22 What is a Disaster?
+08:53 Classification of Natural Disasters
+09:52 Natural Disasters and Hazards in India
+10:44 Earthquakes
+13:08 Yokohama Strategy and International…
+17:57 Socio-environmental Consequences of…
+19:56 Earthquake Hazard Mitigation
+21:25 Tsunami
+24:44 Tropical Cyclone
+27:02 Consequences of Tropical Cyclones
+28:10 Floods
+31:06 Consequence and Control of Floods
+33:17 Droughts
+37:36 Consequences of Drought
+39:39 Landslides
+40:56 Landslide Vulnerability Zones
+42:53 Consequences of Landslides
+43:25 Mitigation
+44:11 Disaster Management
+45:06 Disaster Management Bill, 2005
+45:39 Conclusion
+
+Follow @maargapp on Instagram.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 13:50:00 +0530</pubDate>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/maargapp-ncert-geography-india-class11/ch06_india_physical.mp3?v=21381480" length="57155041" type="audio/mpeg" />
+      <guid isPermaLink="false">maargapp-ncert-geography-india-ch06</guid>
+      <itunes:duration>00:47:37</itunes:duration>
+      <itunes:season>4</itunes:season>
+      <podcast:season name="India Physical Environment">4</podcast:season>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Natural Hazards and Disasters" />
+        <psc:chapter start="00:02:22.200" title="What is a Disaster?" />
+        <psc:chapter start="00:08:53.000" title="Classification of Natural Disasters" />
+        <psc:chapter start="00:09:52.800" title="Natural Disasters and Hazards in India" />
+        <psc:chapter start="00:10:44.600" title="Earthquakes" />
+        <psc:chapter start="00:13:08.100" title="Yokohama Strategy and International…" />
+        <psc:chapter start="00:17:57.200" title="Socio-environmental Consequences of…" />
+        <psc:chapter start="00:19:56.600" title="Earthquake Hazard Mitigation" />
+        <psc:chapter start="00:21:25.000" title="Tsunami" />
+        <psc:chapter start="00:24:44.100" title="Tropical Cyclone" />
+        <psc:chapter start="00:27:02.500" title="Consequences of Tropical Cyclones" />
+        <psc:chapter start="00:28:10.400" title="Floods" />
+        <psc:chapter start="00:31:06.800" title="Consequence and Control of Floods" />
+        <psc:chapter start="00:33:17.200" title="Droughts" />
+        <psc:chapter start="00:37:36.000" title="Consequences of Drought" />
+        <psc:chapter start="00:39:39.300" title="Landslides" />
+        <psc:chapter start="00:40:56.800" title="Landslide Vulnerability Zones" />
+        <psc:chapter start="00:42:53.000" title="Consequences of Landslides" />
+        <psc:chapter start="00:43:25.700" title="Mitigation" />
+        <psc:chapter start="00:44:11.100" title="Disaster Management" />
+        <psc:chapter start="00:45:06.500" title="Disaster Management Bill, 2005" />
+        <psc:chapter start="00:45:39.000" title="Conclusion" />
+      </psc:chapters>
+      <podcast:chapters url="https://raw.githubusercontent.com/jarvez31/automated-podcasts/main/chapters/maargapp-ncert-geography-india-ch06.json" type="application/json+chapters" />
     </item>
   </channel>
 </rss>
