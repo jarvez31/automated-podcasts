@@ -1,0 +1,33 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "The Maurya Age"
+  },
+  {
+   "startTime": 141.6,
+   "title": "Imperial Organization"
+  },
+  {
+   "startTime": 520.9,
+   "title": "Ashoka (273–32 BC)"
+  },
+  {
+   "startTime": 558.2,
+   "title": "Ashokan Inscriptions"
+  },
+  {
+   "startTime": 678.9,
+   "title": "Impact of the Kalinga War"
+  },
+  {
+   "startTime": 977.0,
+   "title": "Internal Policy and Buddhism"
+  },
+  {
+   "startTime": 1180.6,
+   "title": "Ashoka's Place in History"
+  }
+ ]
+}

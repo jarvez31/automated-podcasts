@@ -1,0 +1,33 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Human Evolution: The Old Stone Age"
+  },
+  {
+   "startTime": 290.1,
+   "title": "The Early Man in India"
+  },
+  {
+   "startTime": 434.8,
+   "title": "Phases in the Palaeolithic Age"
+  },
+  {
+   "startTime": 720.7,
+   "title": "The Mesolithic Age: Hunters and Herders"
+  },
+  {
+   "startTime": 870.8,
+   "title": "Art in the Old Stone Age"
+  },
+  {
+   "startTime": 995.6,
+   "title": "Earliest Human Organization"
+  },
+  {
+   "startTime": 1065.8,
+   "title": "Chronology"
+  }
+ ]
+}

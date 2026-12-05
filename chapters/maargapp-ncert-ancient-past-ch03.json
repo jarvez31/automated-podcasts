@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Nature of Sources and Historical…"
+  },
+  {
+   "startTime": 545.0,
+   "title": "Coins"
+  },
+  {
+   "startTime": 763.2,
+   "title": "Inscriptions"
+  },
+  {
+   "startTime": 1103.1,
+   "title": "Literary Sources"
+  },
+  {
+   "startTime": 1859.5,
+   "title": "Foreign Accounts"
+  },
+  {
+   "startTime": 2052.1,
+   "title": "Village Study"
+  },
+  {
+   "startTime": 2111.6,
+   "title": "Natural Sciences"
+  },
+  {
+   "startTime": 2380.6,
+   "title": "Constructing History"
+  },
+  {
+   "startTime": 2856.6,
+   "title": "Chronology"
+  }
+ ]
+}

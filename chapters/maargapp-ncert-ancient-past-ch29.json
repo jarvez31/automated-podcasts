@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Developments in Philosophy"
+  },
+  {
+   "startTime": 84.8,
+   "title": "Samkhya"
+  },
+  {
+   "startTime": 159.7,
+   "title": "Yoga"
+  },
+  {
+   "startTime": 207.8,
+   "title": "Nyaya"
+  },
+  {
+   "startTime": 246.2,
+   "title": "Vaisheshika"
+  },
+  {
+   "startTime": 285.3,
+   "title": "Mimamsa"
+  },
+  {
+   "startTime": 354.6,
+   "title": "Vedanta"
+  },
+  {
+   "startTime": 460.4,
+   "title": "Charvaka and the Materialistic View…"
+  },
+  {
+   "startTime": 662.6,
+   "title": "Chronology"
+  }
+ ]
+}

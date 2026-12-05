@@ -1,0 +1,49 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Legacy in Science and Civilization"
+  },
+  {
+   "startTime": 117.4,
+   "title": "The Varna System"
+  },
+  {
+   "startTime": 283.8,
+   "title": "Philosophical Systems"
+  },
+  {
+   "startTime": 452.5,
+   "title": "Crafts and Technology"
+  },
+  {
+   "startTime": 532.8,
+   "title": "Polity"
+  },
+  {
+   "startTime": 570.8,
+   "title": "Science and Mathematics"
+  },
+  {
+   "startTime": 989.2,
+   "title": "Medicine"
+  },
+  {
+   "startTime": 1078.1,
+   "title": "Geography"
+  },
+  {
+   "startTime": 1130.0,
+   "title": "Art and Literature"
+  },
+  {
+   "startTime": 1349.9,
+   "title": "Strength and Weakness"
+  },
+  {
+   "startTime": 1441.7,
+   "title": "Chronology"
+  }
+ ]
+}
