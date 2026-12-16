@@ -1,0 +1,73 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Transport and Communication"
+  },
+  {
+   "startTime": 85.7,
+   "title": "Land Transport"
+  },
+  {
+   "startTime": 210.6,
+   "title": "National Highways"
+  },
+  {
+   "startTime": 281.4,
+   "title": "Table 7.1 : India Road Network 2020"
+  },
+  {
+   "startTime": 318.5,
+   "title": "National Highways Development Projects"
+  },
+  {
+   "startTime": 526.5,
+   "title": "Bharatmala Pariyojana – 'Road' to…"
+  },
+  {
+   "startTime": 561.7,
+   "title": "Rail Transport"
+  },
+  {
+   "startTime": 621.6,
+   "title": "Table 7.2 : Indian Railways: Railway…"
+  },
+  {
+   "startTime": 784.0,
+   "title": "Konkan Railway"
+  },
+  {
+   "startTime": 837.6,
+   "title": "Water Transport"
+  },
+  {
+   "startTime": 932.4,
+   "title": "Table 7.3 National Waterways of India"
+  },
+  {
+   "startTime": 1059.9,
+   "title": "Oceanic Routes"
+  },
+  {
+   "startTime": 1099.9,
+   "title": "Air Transportation"
+  },
+  {
+   "startTime": 1195.0,
+   "title": "Oil and Gas Pipelines"
+  },
+  {
+   "startTime": 1304.7,
+   "title": "Communication Networks"
+  },
+  {
+   "startTime": 1364.6,
+   "title": "Personal Communication System"
+  },
+  {
+   "startTime": 1408.0,
+   "title": "Mass Communication System"
+  }
+ ]
+}

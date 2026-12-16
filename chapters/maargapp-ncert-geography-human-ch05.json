@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Secondary Activities"
+  },
+  {
+   "startTime": 60.8,
+   "title": "Manufacturing"
+  },
+  {
+   "startTime": 205.4,
+   "title": "Mechanisation"
+  },
+  {
+   "startTime": 337.1,
+   "title": "Access to Market"
+  },
+  {
+   "startTime": 458.0,
+   "title": "Access to Transportation and…"
+  },
+  {
+   "startTime": 585.2,
+   "title": "Industries based on Size"
+  },
+  {
+   "startTime": 705.7,
+   "title": "Large Scale Manufacturing"
+  },
+  {
+   "startTime": 838.9,
+   "title": "(B) Mineral based Industries"
+  },
+  {
+   "startTime": 963.1,
+   "title": "Industries Based on Ownership"
+  }
+ ]
+}

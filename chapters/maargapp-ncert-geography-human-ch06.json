@@ -1,0 +1,45 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Tertiary and Quaternary Activities"
+  },
+  {
+   "startTime": 145.4,
+   "title": "Types of Tertiary Activities"
+  },
+  {
+   "startTime": 310.5,
+   "title": "Retail Trading"
+  },
+  {
+   "startTime": 467.3,
+   "title": "Network and Accessibility"
+  },
+  {
+   "startTime": 637.6,
+   "title": "Services"
+  },
+  {
+   "startTime": 765.8,
+   "title": "People Engaged in Tertiary Activities"
+  },
+  {
+   "startTime": 959.7,
+   "title": "Medical Services for Overseas…"
+  },
+  {
+   "startTime": 1036.5,
+   "title": "Quaternary Activities"
+  },
+  {
+   "startTime": 1133.8,
+   "title": "Quinary Activities"
+  },
+  {
+   "startTime": 1266.0,
+   "title": "Outsourcing"
+  }
+ ]
+}

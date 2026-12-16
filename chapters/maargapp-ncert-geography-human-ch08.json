@@ -1,0 +1,33 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "International Trade"
+  },
+  {
+   "startTime": 138.5,
+   "title": "History of International Trade"
+  },
+  {
+   "startTime": 306.2,
+   "title": "Why Does International Trade Exist?"
+  },
+  {
+   "startTime": 558.2,
+   "title": "Balance of Trade"
+  },
+  {
+   "startTime": 711.3,
+   "title": "Dumping"
+  },
+  {
+   "startTime": 835.6,
+   "title": "Regional Trade Blocs"
+  },
+  {
+   "startTime": 975.0,
+   "title": "Gateways of International Trade"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Gender, Religion and Caste"
+  },
+  {
+   "startTime": 51.3,
+   "title": "Gender and politics"
+  },
+  {
+   "startTime": 85.4,
+   "title": "Public/private division"
+  },
+  {
+   "startTime": 319.7,
+   "title": "Daily time use (hours: Minutes)"
+  },
+  {
+   "startTime": 439.9,
+   "title": "Women's political representation"
+  },
+  {
+   "startTime": 589.5,
+   "title": "Religion, communalism and politics"
+  },
+  {
+   "startTime": 716.4,
+   "title": "Communalism"
+  },
+  {
+   "startTime": 942.7,
+   "title": "Secular state"
+  },
+  {
+   "startTime": 1057.1,
+   "title": "Caste and politics"
+  },
+  {
+   "startTime": 1257.8,
+   "title": "Social and Religious Diversity of India"
+  },
+  {
+   "startTime": 1450.9,
+   "title": "Caste in politics"
+  },
+  {
+   "startTime": 1677.5,
+   "title": "Caste inequality today"
+  },
+  {
+   "startTime": 1793.2,
+   "title": "Percentage of population living below…"
+  },
+  {
+   "startTime": 1868.3,
+   "title": "Politics in caste"
+  }
+ ]
+}

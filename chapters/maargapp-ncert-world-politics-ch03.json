@@ -1,0 +1,45 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Contemporary South Asia"
+  },
+  {
+   "startTime": 77.6,
+   "title": "What is South Asia?"
+  },
+  {
+   "startTime": 925.0,
+   "title": "Timeline of South Asia Since 1947"
+  },
+  {
+   "startTime": 1104.7,
+   "title": "The Military and Democracy in Pakistan"
+  },
+  {
+   "startTime": 1308.6,
+   "title": "Democracy in Bangladesh"
+  },
+  {
+   "startTime": 1496.1,
+   "title": "Monarchy and Democracy in Nepal"
+  },
+  {
+   "startTime": 1657.2,
+   "title": "Ethnic Conflict and Democracy in Sri…"
+  },
+  {
+   "startTime": 1863.0,
+   "title": "India-pakistan Conflicts"
+  },
+  {
+   "startTime": 2105.9,
+   "title": "India and its Other Neighbours"
+  },
+  {
+   "startTime": 2468.7,
+   "title": "Peace and Cooperation"
+  }
+ ]
+}

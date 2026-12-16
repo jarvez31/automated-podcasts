@@ -1,0 +1,45 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Primary Activities"
+  },
+  {
+   "startTime": 60.4,
+   "title": "Hunting and Gathering"
+  },
+  {
+   "startTime": 227.8,
+   "title": "Pastoralism"
+  },
+  {
+   "startTime": 391.4,
+   "title": "Commercial Livestock Rearing"
+  },
+  {
+   "startTime": 468.5,
+   "title": "Agriculture"
+  },
+  {
+   "startTime": 691.7,
+   "title": "Plantation Agriculture"
+  },
+  {
+   "startTime": 824.4,
+   "title": "Mixed Farming"
+  },
+  {
+   "startTime": 951.9,
+   "title": "Mediterranean Agriculture"
+  },
+  {
+   "startTime": 1141.4,
+   "title": "Co-operative Farming"
+  },
+  {
+   "startTime": 1229.1,
+   "title": "Mining"
+  }
+ ]
+}
